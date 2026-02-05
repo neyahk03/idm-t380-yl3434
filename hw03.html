@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessibility HW | Yen Luong</title>
+    <link rel="stylesheet" type="text/css" href="css/project.css">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="icon" href="images/profileicon.png">
+</head>
+
+<body>
+        <a class="skip-link" href="#main">Skip to main content</a>
+
+        <header>
+            <nav aria-label="Primary">
+                <p class="logo">
+                    <a href="index.html">Yen Luong</a>
+                </p>
+                <button class="btn-menu" type="button" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false">
+                        <span class="bar1" aria-hidden="true"></span>
+                        <span class="bar2" aria-hidden="true"></span>
+                        <span class="bar3" aria-hidden="true"></span>
+                </button>
+
+                <div class="navbar" id="primary-nav">
+                    <ul>
+                        <li><a href="index.html">Project</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="mailto:yl3434@drexel.edu" target="_blank">Contact</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+
+        <main id="main">
+            <img class="hero-image" src="images/petes-v2/hero-image.png" alt="Pete's app mockup">
+
+        <section id="overview" class="overview-container">
+                <header class="name">
+                        <img class="logo" src="images/petes/petes-logo.png" alt="Pete's logo">
+                   
+        
+                    <h1>Food Ordering App</h1>
+
+                </header>
+
+                <section aria-labelledby="project-overview">
+                    <h2 id="project-overview">
+                        Project Overview
+                    </h2>
+        
+                    <p>Our team designed and developed a mobile ordering app for Pete's Little Lunchbox, streamlining the confusing and cluttered menu and ordering flow while preserving its signature red branding. We utilized Figma to create and refine prototypes through user testing before bringing the design to life with HTML, CSS, JavaScript, PHP, and a MySQL database. We kept our workflow organized and efficient through Microsoft Teams and FigJam. </p>
+
+                    <p>
+                        Our goal is now to enter the final stages of research and iteration to ensure an intuitive and user friendly experience before developing the final product. 
+                    </p>
+                </section>
+
+            <section class="hero-phone" aria-labelledby="details-title">
+            
+                <h2 class="big-title" id="details-title">
+                    Details
+                </h2>
+
+                <div class="description">
+                    
+                    <dl class="info">
+                        <dt>Role</dt>
+                        <dd>Backend Developer and Data Architecture</dd>
+                        <dt>My team</dt>
+                        <dd>
+                            <ul>
+                                <li><strong>Sreeja Satish</strong> - Project Manger and Data Architecture</li>
+                                <li><strong>Yi Huan Yang</strong> - Project Manager and Designer</li>
+                                <li><strong>Fei Young</strong> - Designer and Frontend Developer</li>
+                                <li><strong>Maple Tieu</strong> - Designer and Data Architect</li>
+                            </ul>
+                        </dd>
+                        <dt>Duration</dt>
+                        <dd>Winter 2025</dd>
+                        <dt>Languages</dt>
+                        <dd>PHP, mySQL, HTML, CSS, Javascript</dd>
+                    </dl>
+    
+                    
+                </div>
+                
+            </section>
+            
+            
+            </section>
+
+        <section id="context" aria-labelledby="context-title">
+            <a class="live-link-button" href="https://digmstudents.westphal.drexel.edu/~yl3434/beepbop/final/login-signup.php" target="_blank" rel="noopener">
+                Go here to see live site
+            </a>
+
+
+            <h2 class="big-title" id="context-title">
+                Context and Challenge
+            </h2>
+    
+    
+            <h3 class="small-title">
+                Background
+            </h3>
+            
+            <p>
+                In a previous course, we were tasked to design a functioning Figma prototype for a food truck app. We took this project further by refining the design and developing a functional and dynamic app through repetitive user research and testing. 
+            </p>
+    
+            <h3 class="small-title">
+                Problem
+            </h3>
+    
+            <p class="text">
+                Though Pete's menu initially appeared extensive, it was actually quite small—the illusion of length came from the many customization options displayed at a glance. This presented a unique challenge, as we needed to streamline the menu in a way that maintained its variety without overwhelming users.
+                Additionally, the business lacked a social media presence or branding beyond the truck itself, which featured a red, white, and black color scheme. This gave us creative freedom but also solidified red as the dominant color in our design. Red proved to be both a challenge and an asset—its bold presence made a strong visual impact, yet required thoughtful application to avoid overwhelming the branding. In the end, it became a defining element of Pete's identity, striking a balance between vibrancy and usability.
+            </p>
+    
+    
+            <h3 class="small-title">
+                Goal and Objectives
+            </h3>
+
+            <p class="text"><strong>Our goals for this project included:</strong></p>
+            <ul>
+                <li>Incorporate a dynamic MySQL database to easily pull menu items information</li>
+                <li>Seamless PHP integration to simplify and clean repetitive code</li>
+                <li>Create item detail pages that include customization options in order to simplify the number of repetitive menu items</li>
+                <li>Incorporate an intuitive and clean navigation system and filtering system</li>
+                <li>Create a strong brand identity through the use of a mascot and a consistent color scheme</li>
+            </ul>
+
+            <p class="text"><strong>How we will measure sucess:</strong></p>
+            <p class="text">Our goal is to achieve 90% positive feedback from users as we move from the first user testing to the final user testing. This means ensuring that the web app is intuitive, user-friendly, and meets the needs of our target audience. Additionally, we aim for the web app to function seamlessly, eliminating any bugs or technical issues that could hinder the user experience. By continuously refining the interface, improving performance, and addressing user concerns, we strive to create a polished and reliable product.</p>
+        </section> 
+    
+        <section id="timeline">
+            <h2 class="big-title">
+                Timeline
+            </h2>
+
+            <p class="text">
+                Although the project lasted for 10 weeks with three main stages—Alpha, Beta, and Final—I primarily focused on backend development, so my personal timeline consisted of three key stages:
+            </p>
+
+            <ul>
+                <li>
+                    <strong>Getting Started</strong> - In this initial phase, I focused on setting up the worksheet and database, laying the groundwork for data storage and retrieval. This step was crucial in ensuring a structured and scalable foundation for the web app.
+                </li>
+                <li>
+                    <strong>Alpha Phase</strong> - During this phase, I developed the static pages using only HTML and CSS, translating the Figma prototype into a live webpage. The goal was to accurately bring the visual design to life while maintaining responsiveness and accessibility.
+                </li>
+                <li>
+                    <strong>Final Phase (Backend Integration)</strong> - This stage involved integrating PHP and SQL into the project, making the web app interactive. I worked on features like handling user input, managing the cart, storing order details, and ensuring seamless database connectivity to create a functional and dynamic user experience.
+                </li>
+            </ul>
+
+        </section>
+
+        <section id="insight">
+            <h2 class="big-title">Process and Insight</h2>
+
+            <h3 id="start" class="medium-title">Getting started</h3>
+
+            <p class="text">
+                Before starting the prototype, I collaborated with the team's data architecture to clean and structure Pete's menu in a well-organized spreadsheet. I then built a MySQL database, ensuring all necessary tables were set up for seamless integration into the project. To enhance user experience and minimize redundancy, we streamlined the menu by consolidating similar items. For example, instead of listing 10 separate breakfast sandwiches, we combined them into a single customizable option, allowing users to select their preferred bread, protein, and condiments. This approach made the menu more intuitive and easier to navigate.
+
+            </p>
+
+            <figure class="photo">
+                <img src="images/petes-v2/menu.jpg" alt="menu">
+                <figcaption>The original menu</figcaption>
+            </figure>
+
+            <p class="text">
+                With the database in place, I implemented a PHP script to dynamically fetch menu data, ensuring smooth integration with the front end. Using prepared statements for security, the script queries both the main menu tables and customizable ingredient tables based on user-provided GET parameters. The retrieved data is stored in associative arrays, enabling efficient processing and seamless display within the app.
+
+            </p>
+
+            <figure class="photo">
+
+                    <img src="images/petes-v2/main-php.png" alt="example 1">
+            </figure>
+
+            <p class="text">
+                The site below displays all the data (items, price, and images) retrieved from the database.
+            </p>
+
+            <a class="live-link-button" href="http://localhost:8888/2501-idm216-beepbop/main.php" target="_blank" rel="noopener">
+                Database
+            </a>
+        </section>
+    
+        <section id="solution">
+            <h2 class="big-title">
+                Solution
+            </h2>
+
+
+            <figure class="photo video">
+                <video controls loop muted>
+                    <source src="images/petes-v2/final.mov" type="video/quicktime">
+                </video>
+                <figcaption>Final version runthrough</figcaption>
+            </figure>
+
+
+    
+            <p class="text">
+                For this project, our team designed and developed a seamless online ordering experience with a user-friendly interface and smooth interactions. The web app allows users to browse the menu, customize their orders, and proceed through checkout with ease. Below are the key design and development highlights that define the final product:
+
+            </p>
+
+            <section class="text" aria-labelledby="ux-navigation">
+                <h3 class="small-title" id="ux-navigation">
+                    User Experience &amp; Navigation
+                </h3>
+
+                <p>
+                    The navigation structure is intuitive, ensuring users can smoothly transition between menu selection, cart review, and checkout. The shopping bag dynamically updates, reflecting real-time changes when items are added, removed, or modified. If the cart is empty, the screen displays a friendly message with a call-to-action button leading users back to the menu.
+                </p>
+            </section>
+
+            <section class="text" aria-labelledby="checkout-process">
+                <h3 class="small-title" id="checkout-process">
+                    Checkout Process
+                </h3>
+
+                <p>
+                    Users can finalize their order by selecting a payment method, pickup time, and tip amount. The default settings ensure a quick ordering process, with pickup set to "ASAP" and no tip selected. These preferences are stored in localStorage, allowing users to revisit the checkout page without losing their selections.
+
+                </p>
+                <p>
+                    The payment method selection provides multiple options such as Google Pay, Apple Pay, Venmo, or cash on pickup. The UI updates dynamically based on the user's selection, ensuring a smooth checkout experience.
+
+                </p>
+            </section>
+
+            
+                <h3 class="small-title">Live Project</h3>
+
+                <a class="live-link-button" href="https://digmstudents.westphal.drexel.edu/~yl3434/beepbop/final/login-signup.php" target="_blank" rel="noopener">
+                    Go here to see the final version
+                </a>
+            
+            
+    
+        </section>
+
+        <nav class="menu" aria-label="Footer">
+            <ul>
+                <li><a href="index.html">Project</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="mailto:yl3434@drexel.edu">Contact</a></li>
+            </ul>
+        </nav>
+        </main>
+
+        <footer>
+            <p>© 2024 Yen Luong</p>
+        </footer>
+    </body>
+
+</html>           
