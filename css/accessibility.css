@@ -11,6 +11,51 @@
 } */
 
 
+html {
+    --red: #a63b33;
+    --lightblue: #AEE2FD;
+    --lightpink: #FFCBD4;
+    --dark-red: #5E0D00;
+
+    --orange: #FF8400;
+
+    --background-color: var(--white);
+    --foreground-color: var(--red);
+    --accent-color-1: var(--dark-red);
+    --accent-color-2: var(--blue);
+    --accent-color-3: var(--light-blue);
+
+    --font-light: 'poppinslight';
+    --font-regular: 'poppinsregular';
+    --font-bold: 'phudublack', var(--font-regular);
+
+    --rhythm: 2rem;
+
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    font-size: clamp(1rem, 2.5vw, 1.125rem);
+    line-height: 1.6em;
+    word-spacing: 0.12em;
+
+
+}
+
+/* nav bar and menu */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 10rem;
+    padding-right: 5rem;
+
+}
+
+/* skip link */
 .skip-link {
     position: absolute;
     top: -3rem;
@@ -25,14 +70,6 @@
     top: 0;
 }
 
-body {
-    font-family: "Roboto", sans-serif;
-    font-size: clamp(1rem, 2.5vw, 1.125rem);
-    line-height: 1.6em;
-    word-spacing: 0.12em;
-
-
-}
 
 .hero-image {
     width: 80vw;
@@ -41,31 +78,13 @@ body {
 img.logo {
     width: 40vw;
     margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    padding: 2rem 0;
 }
 
-.text {
-    max-width: 70ch;
-    margin: 0 auto;
-}
 
-h2.big-title {
-    text-align: center;
-    font-size: 3rem;
-    font-weight: 600;
-    color: var(--dark-red);
-    margin: 0 0 2rem 0;
-}
-
-h3.small-title {
-    text-align: center;
-    font-size: 1.5rem;
-    font-weight: 500;
-    color: var(--dark-red);
-    margin: 3rem 0 1rem 0;
-    padding: 0;
-}
-
-.live-link-button {
+a.live-link-button {
     display: block;
     width: fit-content;
     margin: 2rem auto;
@@ -81,12 +100,416 @@ h3.small-title {
     font: inherit;
 }
 
-.live-link-button:hover {
+a.live-link-button:hover {
     transform: scale(1.05);
 }
 
-.live-link-button:active {
+a.live-link-button:visited {
     color: white;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: black;
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+
+    a:visited {
+        color: black;
+    }
+}
+
+.logo:hover {
+
+    color: var(--lightpink);
+}
+
+
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--dark-red);
+    margin-top: 2rem;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--dark-red);
+    margin: 0 0 2rem 0;
+}
+
+h3, .medium-title {
+    text-align: center;
+    font-size: 1.7rem;
+    font-weight: 500;
+    color: var(--dark-red);
+    margin-bottom: 1rem;
+    padding: 0;
+    padding-top: 1rem;
+}
+
+
+h4, .small-title {
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--dark-red);
+    margin: 3rem 0 1rem 0;
+    padding: 0;
+}
+
+dt {
+    font-weight: 800;
+    display: inline-block;
+}
+
+
+.navbar {
+    ul {
+        display: flex;
+        padding-left: 0;
+    }
+
+    li {
+        list-style-type: none;
+        color: black;
+    }
+
+    li a {
+        color: black;
+        text-decoration: none;
+        padding-inline: 2rem;
+    }
+
+    li a:last-child {
+        padding-right: 0;
+    }
+
+    li a:visited{
+        color: black;
+    }
+}
+
+.btn-menu {
+    display: none;
+
+}
+
+.menu {
+    display: none;
+}
+
+.footer-menu ul {
+    display: flex;
+    justify-content: center;
+    padding-left: 0;
+    gap: 2rem;
+}
+
+.footer-menu li {
+    list-style-type: none;
+}
+
+.footer-menu a {
+    color: black;
+    text-decoration: none;
+}
+
+.footer-menu a:visited {
+    color: black;
+}
+
+
+.hero-image {
+    margin: 0 10rem;
+    border-radius: 2rem;
+
+    background-color: lightyellow;
+
+    
+    img {
+        width: 100%;
+        border-radius: 2rem;
+    }
+}
+
+.overview-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 2rem 10rem;
+    grid-gap: 2rem;
+
+
+    div {
+        padding: 0; 
+    }
+
+    .name {
+        text-align: center;
+        margin-top: 2rem;
+    }
+
+    div {
+        line-height: 2rem;
+    }
+}
+
+
+.logo {
+    
+}
+
+section {
+    padding: 3rem;
+    padding-bottom: 0;
+}
+
+article[aria-labelledby="project-overview"] p {
+  margin: 0; 
+}
+
+p, ul {
+    line-height: 2rem;
+    max-width: 70ch;
+    margin: 0 auto;
+}
+
+footer {
+    font-size: 0.75rem;
+    text-align: center;
+}
+
+figure{
+    background-color: lightgray;
+
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+    margin: 2rem auto;
+    flex-direction: column;
+    border-radius: 1rem;
+
+    width: 80%;
+    
+    img {
+        width: 50%;
+        margin: 0 auto;
+        
+    }
+
+    img + img {
+        margin-top: 2rem;
+    }
+}
+
+figcaption{
+        font-size: 1rem;
+        text-align: center;
+        margin: 0;
+        margin-top: 1rem;
+    }
+
+
+video {
+    width: 30%;
+    margin: 0 auto;
+}
+
+
+.footer-menu {
+    display: none;
+}
+
+
+@media screen and (max-width: 1100px) {
+    .hero-image {
+        margin: 0 2rem;
+
+    }
+
+    .overview-container {
+        padding: 2rem;
+        grid-template-columns: 1fr;
+    }
+
+    nav{
+        padding: 2rem;
+    }
+
+    section {
+        padding: 0;
+    }
+
+    .hero {
+        margin: 5rem;
+        /* grid-template-columns: 1fr; */
+    }
+
+    p {
+        margin: 0 10rem;
+        line-height: 2.4rem;
+    }
+
+
+    video {
+        padding-top: 1rem;
+        padding: 1rem 10rem;
+    
+    }
+}
+
+@media screen and (max-width: 550px) {
+    .navbar {
+        display: none;
+    }
+
+    .btn-menu {
+        display: block;
+    }
+
+    .btn-menu:hover {
+        cursor: pointer;
+    }
+
+    .btn-menu span {
+        height: 2px;
+        width: 30px;
+        background-color: black;
+        margin: 5px 0;
+        transition: 0.3s;
+    }
+    
+    button {
+        border: none;
+        background-color: transparent;
+        margin: 0;
+        padding: 0;
+        z-index: 60;
+    }
+
+    .btn-menu.change {
+        .bar1 {
+            transform: translate(0, 7px) rotate(-45deg);
+        }
+        
+        .bar2 {opacity: 0;}
+        
+        .bar3 {
+            transform: translate(0, -7px) rotate(45deg);
+        }
+    }
+
+    .footer-menu {
+        display: block;
+        background-color: var(--lightpink);
+        /* grid-column: 1/8;
+        grid-row-start: 1; */
+        text-align: center;
+        /* font-family: var(--font-bold); */
+        position: fixed;
+        width: 100vw;
+    
+        transform: translateY(-100vh);
+        transition: transform 225ms ease-in-out;
+        z-index: 50;
+        right: 0;
+        top: 0;
+        height: 100vh;
+    
+        
+        ul {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            /* transform: translateY(-56px); */
+            
+            display: flex;
+            flex-direction: column;
+            /* font-size: 3rem; */
+            font-weight: 400;
+            justify-content: center;
+    
+        }
+    
+        ul li {
+            list-style-type: none;
+            margin: 1rem 0;
+    
+            a {
+                text-decoration: none;
+                color: black;
+            }
+    
+            a:visited {
+                color: black;
+            }
+    
+            a:active {
+                text-decoration:underline;
+            }
+    
+            a:active {
+                text-decoration: underline;
+            }
+        }
+    }
+
+    .menu.open {
+        transform: none;
+    }
+
+    /* body */
+
+    
+    .hero {
+        margin: 1rem;
+        grid-template-columns: 1fr;
+        line-height: 2.4rem;
+    }
+
+    p {
+        margin: 0 3rem;
+        line-height: 2.4rem;
+    }
+
+
+
+    section {
+        margin: 1rem 1rem;
+    }
+
+    img{
+        margin: 0 1rem;
+    }
+
+    video {
+        padding-top: 1rem;
+        padding: 1rem 1rem;
+    
+    }
+
+    figure {
+
+        margin: 1rem 0;
+        width: 100%;
+        
+        img {
+            width: 100%;
+        }
+
+    
+    }
+
+    video {
+        width: 80%;
+    }
+    
 }
 
 
