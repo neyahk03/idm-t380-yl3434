@@ -10,12 +10,12 @@
 </head>
 
 <body>
-        <a class="skip-link" href="#main">Skip to main content</a>
+        <a class="skip-link" href="#main" aria-label="Skip to main content">Skip to main content</a>
 
         <header>
             <nav aria-label="Primary">
                     
-                <a class="logo" href="index.html">Yen Luong</a>
+                <a class="logo" href="index.html" aria-label="Yen Luong home">Yen Luong</a>
                 
                 <button class="btn-menu" type="button" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false">
                         <span class="bar1" aria-hidden="true"></span>
@@ -25,32 +25,32 @@
 
                 <div class="navbar" id="primary-nav">
                     <ul>
-                        <li><a href="index.html">Project</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="mailto:yl3434@drexel.edu" target="_blank" rel="noopener">Contact</a></li>
+                        <li><a href="index.html" aria-label="Project">Project</a></li>
+                        <li><a href="about.html" aria-label="About">About</a></li>
+                        <li><a href="mailto:yl3434@drexel.edu" target="_blank" rel="noopener" aria-label="Contact">Contact</a></li>
                     </ul>
                 </div>
                 <nav class="menu" aria-label="Primary (Mobile)">
                     <ul>
-                        <li><a href="index.html">Project</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="mailto:yl3434@drexel.edu" target="_blank" rel="noopener">Contact</a></li>
+                        <li><a href="index.html" aria-label="Project">Project</a></li>
+                        <li><a href="about.html" aria-label="About">About</a></li>
+                        <li><a href="mailto:yl3434@drexel.edu" target="_blank" rel="noopener" aria-label="Contact">Contact</a></li>
                     </ul>
                 </nav>
             </nav>
         </header>
 
-        <main>
-            <header class="name">
-                <img class="hero-image" src="images/petes-v2/hero-image.png" alt="Pete's app mockup">
+        <main id="main" tabindex="-1">
+            <section aria-label="project Title" class="title">
+                <img class="hero-image" aria-labelledby="Project-title" src="images/petes-v2/hero-image.png" alt="Images shoes 4 phone screen which includes home screen, order number screen, customize item screen and cart screen from left to right">
                     
-                <img class="logo" src="images/petes/petes-logo.png" alt="Pete's logo">
+                <img class="logo" aria-labelledby="project-title" src="images/petes/petes-logo.png" alt="Pete's logo, wavy red text says Pete's Little Lunch Box">
     
                 <h1>Pete's Little Lunch Box - Food Ordering App</h1>
 
-            </header>
+            </section>
 
-        <section id="main" class="overview-container">
+        <section aria-labelledby="project-overview" class="overview-container">
 
             <article aria-labelledby="project-overview">
                 <h2 id="project-overview">
@@ -61,7 +61,7 @@
 
                 Our goal is now to enter the final stages of research and iteration to ensure an intuitive and user friendly experience before developing the final product.</p>
 
-                <a class="live-link-button" target="_blank" rel="noopener" href="https://digmstudents.westphal.drexel.edu/~yl3434/beepbop/final/login-signup.php">
+                <a class="live-link-button" target="_blank" rel="noopener" href="https://digmstudents.westphal.drexel.edu/~yl3434/beepbop/final/login-signup.php" aria-label="View live site">
                 View live site
             </a>
             </article>
@@ -124,7 +124,7 @@
             </h3>
 
             <p><strong>Our goals for this project included:</strong></p>
-            <ul>
+            <ul aria-label="List of our goals for this project">
                 <li>Incorporate a dynamic MySQL database to easily pull menu items information</li>
                 <li>Seamless PHP integration to simplify and clean repetitive code</li>
                 <li>Create item detail pages that include customization options in order to simplify the number of repetitive menu items</li>
@@ -136,14 +136,14 @@
             <p>Our goal is to achieve 90% positive feedback from users as we move from the first user testing to the final user testing. This means ensuring that the web app is intuitive, user-friendly, and meets the needs of our target audience. Additionally, we aim for the web app to function seamlessly, eliminating any bugs or technical issues that could hinder the user experience. By continuously refining the interface, improving performance, and addressing user concerns, we strive to create a polished and reliable product.</p>
         </section> 
     
-        <section id="timeline">
-            <h2>Timeline</h2>
+        <section aria-labelledby="project-timeline">
+            <h2 id="project-timeline">Timeline</h2>
 
             <p>
                 Although the project lasted for 10 weeks with three main stages—Alpha, Beta, and Final—I primarily focused on backend development, so my personal timeline consisted of three key stages:
             </p>
 
-            <ul>
+            <ul aria-lable="Timeline of the project">
                 <li>
                     <strong>Getting Started</strong> - In this initial phase, I focused on setting up the worksheet and database, laying the groundwork for data storage and retrieval. This step was crucial in ensuring a structured and scalable foundation for the web app.
                 </li>
@@ -157,18 +157,21 @@
 
         </section>
 
-        <section id="insight">
-            <h2>Process and Insight</h2>
+        <section aria-labelledby="project-insight">
+            <h2 id="project-insight">Process and Insight</h2>
 
-            <h3 id="start">Getting started</h3>
+            <article aria-labelledby="getting-started">
 
-            <p>
-                Before starting the prototype, I collaborated with the team's data architecture to clean and structure Pete's menu in a well-organized spreadsheet. I then built a MySQL database, ensuring all necessary tables were set up for seamless integration into the project. To enhance user experience and minimize redundancy, we streamlined the menu by consolidating similar items. For example, instead of listing 10 separate breakfast sandwiches, we combined them into a single customizable option, allowing users to select their preferred bread, protein, and condiments. This approach made the menu more intuitive and easier to navigate.
+                <h3 aria-lable="getting-started">Getting started</h3>
+    
+                <p>
+                    Before starting the prototype, I collaborated with the team's data architecture to clean and structure Pete's menu in a well-organized spreadsheet. I then built a MySQL database, ensuring all necessary tables were set up for seamless integration into the project. To enhance user experience and minimize redundancy, we streamlined the menu by consolidating similar items. For example, instead of listing 10 separate breakfast sandwiches, we combined them into a single customizable option, allowing users to select their preferred bread, protein, and condiments. This approach made the menu more intuitive and easier to navigate.
+    
+                </p>
+            </article>
 
-            </p>
-
-            <figure class="photo">
-                <img src="images/petes-v2/menu.jpg" alt="original menu of Pete's Little Lunch Box">
+            <figure class="photo" aria-lable="Original Menu Of Pete's">
+                <img src="images/petes-v2/menu.jpg" alt="images shows a lightblue original menu of Pete's Little Lunch Box">
                 <figcaption>The original menu</figcaption>
             </figure>
 
@@ -177,28 +180,26 @@
 
             </p>
 
-            <figure>
+            <figure aria-label="Code snippet of how database imported">
 
                     <img src="images/petes-v2/main-php.png" alt="example code showing database imported">
             </figure>
 
 
-            <a class="live-link-button" href="https://digmstudents.westphal.drexel.edu/~yl3434/beepbop/main.php" target="_blank" rel="noopener">
+            <a class="live-link-button" href="https://digmstudents.westphal.drexel.edu/~yl3434/beepbop/main.php" target="_blank" rel="noopener" aria-label="View database dump">
                 View database dump
             </a>
         </section>
     
-        <section>
-            <h2>Solution</h2>
+        <section aria-labelledby="project-solution">
+            <h2 id="project-solution">Solution</h2>
 
-
-            <figure class="photo video">
-                <video controls loop muted>
+            <figure aria-lable="runthrough video of pete's app, showing the flow of how to order from the app" class="photo video">
+                <video controls loop muted aria-label="Final version runthrough video">
                     <source src="images/petes-v2/final.mov" type="video/quicktime">
                 </video>
                 <figcaption>Final version runthrough</figcaption>
             </figure>
-
 
     
             <p>
@@ -206,34 +207,34 @@
 
             </p>
 
-            <section aria-labelledby="ux-navigation">
-                <h3 id="ux-navigation">
+            <aritcle aria-labelledby="user-experience">
+                <h3 id="user-experience">
                     User Experience &amp; Navigation
                 </h3>
 
                 <p>
                     The navigation structure is intuitive, ensuring users can smoothly transition between menu selection, cart review, and checkout. The shopping bag dynamically updates, reflecting real-time changes when items are added, removed, or modified. If the cart is empty, the screen displays a friendly message with a call-to-action button leading users back to the menu.
                 </p>
-            </section>
+            </aritcle>
 
-            <section aria-labelledby="checkout-process">
-                <h3 class="small-title" id="checkout-process">
+            <article aria-labelledby="checkout-process">
+                <h3 id="checkout-process">
                     Checkout Process
                 </h3>
 
                 <p>Users can finalize their order by selecting a payment method, pickup time, and tip amount. The default settings ensure a quick ordering process, with pickup set to "ASAP" and no tip selected. These preferences are stored in localStorage, allowing users to revisit the checkout page without losing their selections </p>
                 <p>The payment method selection provides multiple options such as Google Pay, Apple Pay, Venmo, or cash on pickup. The UI updates dynamically based on the user's selection, ensuring a smooth checkout experience.</p>
 
-            </section>
+            </article>
 
-            <section>
+            <article aria-labelledby="view-project">
 
-                <h3 class="small-title">Live Project</h3>
+                <h3 id="view-project">Live Project</h3>
 
-                <a class="live-link-button" href="https://digmstudents.westphal.drexel.edu/~yl3434/beepbop/final/login-signup.php" target="_blank" rel="noopener">
+                <a class="live-link-button" href="https://digmstudents.westphal.drexel.edu/~yl3434/beepbop/final/login-signup.php" target="_blank" rel="noopener" aria-label="Go here to see the final version">
                     Go here to see the final version
                 </a>
-            </section>
+            </article>
             
             
     
@@ -241,14 +242,14 @@
 
         <nav class="footer-menu" aria-label="Footer">
             <ul>
-                <li><a href="index.html">Project</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="mailto:yl3434@drexel.edu">Contact</a></li>
+                <li><a href="index.html" aria-label="Project">Project</a></li>
+                <li><a href="about.html" aria-label="About">About</a></li>
+                <li><a href="mailto:yl3434@drexel.edu" aria-label="Contact">Contact</a></li>
             </ul>
         </nav>
         </main>
 
-        <footer>
+        <footer aria-label="Site footer">
             <p>© 2024 Yen Luong</p>
         </footer>
     </body>
