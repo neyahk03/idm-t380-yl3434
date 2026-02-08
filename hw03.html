@@ -7,15 +7,16 @@
     <link rel="stylesheet" type="text/css" href="css/style.css">
     <link rel="stylesheet" type="text/css" href="css/accessibility.css">
     <link rel="icon" href="images/profileicon.png">
+    <link rel="scripts" href="scripts/index-nav.js">
 </head>
 
 <body>
         <a class="skip-link" href="#main" aria-label="Skip to main content">Skip to main content</a>
 
-        <header>
-            <nav aria-label="Primary">
+        <header >
+            <nav aria-label="Navigation Bar">
                     
-                <a class="logo" href="index.html" aria-label="Yen Luong home">Yen Luong</a>
+                <a class="logo" role="button" href="index.html" aria-label="go to home">Yen Luong</a>
                 
                 <button class="btn-menu" type="button" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false">
                         <span class="bar1" aria-hidden="true"></span>
@@ -25,26 +26,26 @@
 
                 <div class="navbar" id="primary-nav">
                     <ul>
-                        <li><a href="index.html" aria-label="Project">Project</a></li>
-                        <li><a href="about.html" aria-label="About">About</a></li>
-                        <li><a href="mailto:yl3434@drexel.edu" target="_blank" rel="noopener" aria-label="Contact">Contact</a></li>
+                        <li><a href="index.html" role="button" aria-label="Project">Project</a></li>
+                        <li><a href="about.html" role="button" aria-label="About">About</a></li>
+                        <li><a href="mailto:yl3434@drexel.edu" target="_blank" rel="noopener"  role="button" aria-label="Contact">Contact</a></li>
                     </ul>
                 </div>
                 <nav class="menu" aria-label="Primary (Mobile)">
                     <ul>
-                        <li><a href="index.html" aria-label="Project">Project</a></li>
-                        <li><a href="about.html" aria-label="About">About</a></li>
-                        <li><a href="mailto:yl3434@drexel.edu" target="_blank" rel="noopener" aria-label="Contact">Contact</a></li>
+                        <li><a role="button" href="index.html" aria-label="Project">Project</a></li>
+                        <li><a role="button" href="about.html" aria-label="About">About</a></li>
+                        <li><a role="button" href="mailto:yl3434@drexel.edu" target="_blank" rel="noopener" aria-label="Contact">Contact</a></li>
                     </ul>
                 </nav>
             </nav>
         </header>
 
         <main id="main" tabindex="-1">
-            <section aria-label="project Title" class="title">
-                <img class="hero-image" aria-labelledby="Project-title" src="images/petes-v2/hero-image.png" alt="Images shoes 4 phone screen which includes home screen, order number screen, customize item screen and cart screen from left to right">
+            <section class="title">
+                <img class="hero-image" src="images/petes-v2/hero-image.png" alt="Images shoes 4 phone screen which includes home screen, order number screen, customize item screen and cart screen from left to right">
                     
-                <img class="logo" aria-labelledby="project-title" src="images/petes/petes-logo.png" alt="Pete's logo, wavy red text says Pete's Little Lunch Box">
+                <img class="logo" src="images/petes/petes-logo.png" alt="Pete's logo, wavy red text says Pete's Little Lunch Box">
     
                 <h1>Pete's Little Lunch Box - Food Ordering App</h1>
 
@@ -52,7 +53,7 @@
 
         <section aria-labelledby="project-overview" class="overview-container">
 
-            <article aria-labelledby="project-overview">
+            <article>
                 <h2 id="project-overview">
                     Project Overview
                 </h2>
@@ -61,12 +62,12 @@
 
                 Our goal is now to enter the final stages of research and iteration to ensure an intuitive and user friendly experience before developing the final product.</p>
 
-                <a class="live-link-button" target="_blank" rel="noopener" href="https://digmstudents.westphal.drexel.edu/~yl3434/beepbop/final/login-signup.php" aria-label="View live site">
+                <a role="button" class="live-link-button" target="_blank" rel="noopener" href="https://digmstudents.westphal.drexel.edu/~yl3434/beepbop/final/login-signup.php" aria-label="View live site">
                 View live site
             </a>
             </article>
 
-            <article aria-labelledby="project-details">
+            <article>
             
                 <h2 id="project-details">Details</h2>
 
@@ -145,13 +146,13 @@
 
             <ul aria-lable="Timeline of the project">
                 <li>
-                    <strong>Getting Started</strong> - In this initial phase, I focused on setting up the worksheet and database, laying the groundwork for data storage and retrieval. This step was crucial in ensuring a structured and scalable foundation for the web app.
+                    <strong>Getting Started:</strong> In this initial phase, I focused on setting up the worksheet and database, laying the groundwork for data storage and retrieval. This step was crucial in ensuring a structured and scalable foundation for the web app.
                 </li>
                 <li>
-                    <strong>Alpha Phase</strong> - During this phase, I developed the static pages using only HTML and CSS, translating the Figma prototype into a live webpage. The goal was to accurately bring the visual design to life while maintaining responsiveness and accessibility.
+                    <strong>Alpha Phase:</strong> During this phase, I developed the static pages using only HTML and CSS, translating the Figma prototype into a live webpage. The goal was to accurately bring the visual design to life while maintaining responsiveness and accessibility.
                 </li>
                 <li>
-                    <strong>Final Phase (Backend Integration)</strong> - This stage involved integrating PHP and SQL into the project, making the web app interactive. I worked on features like handling user input, managing the cart, storing order details, and ensuring seamless database connectivity to create a functional and dynamic user experience.
+                    <strong>Final Phase (Backend Integration):</strong> This stage involved integrating PHP and SQL into the project, making the web app interactive. I worked on features like handling user input, managing the cart, storing order details, and ensuring seamless database connectivity to create a functional and dynamic user experience.
                 </li>
             </ul>
 
@@ -162,7 +163,7 @@
 
             <article aria-labelledby="getting-started">
 
-                <h3 aria-lable="getting-started">Getting started</h3>
+                <h3 id="getting-started">Getting started</h3>
     
                 <p>
                     Before starting the prototype, I collaborated with the team's data architecture to clean and structure Pete's menu in a well-organized spreadsheet. I then built a MySQL database, ensuring all necessary tables were set up for seamless integration into the project. To enhance user experience and minimize redundancy, we streamlined the menu by consolidating similar items. For example, instead of listing 10 separate breakfast sandwiches, we combined them into a single customizable option, allowing users to select their preferred bread, protein, and condiments. This approach made the menu more intuitive and easier to navigate.
