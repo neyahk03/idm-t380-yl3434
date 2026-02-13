@@ -10,6 +10,41 @@
         "wdth" 100;
 } */
 
+:root {
+    /* primary pink */
+    --color-pink-dark: #B24B68;
+    --color-pink-mid: #FA6A92;
+    --color-pink-light: #FFF0F4;
+
+    /* secondary yellow */
+    --color-yellow-dark: #B49644;
+    --color-yellow-mid: #FED361;
+    --color-yellow-light: #FFF1CE;
+
+    /* neutral */
+    --color-neutral-black: #1f1f1f;
+    --color-neutral-dark: #585052;
+    --color-neutral-mid: #9C9899;
+    --color-neutral-light: #E0DFDF;
+    --color-neutral-white: #FFFFFF;
+
+    /* red */
+    --color-red-dark: #B24B68;
+    --color-red-mid: #FA6A92;
+    --color-red-light: #FFF0F4;
+
+    /* green */
+    --color-green-dark: #006B46;
+    --color-green-mid: #008F5D;
+    --color-green-light: #D9EEE7;
+
+    --dark-text: var(--color-pink-light);
+    --dark-title: var(--color-pink-mid);
+    --dark-background: var(--color-neutral-black);
+
+
+}
+
 
 html {
     --red: #a63b33;
@@ -242,7 +277,7 @@ dt {
     margin: 0 10rem;
     border-radius: 2rem;
 
-    background-color: lightyellow;
+    background-color: var(--color-yellow-light);
 
     
     img {
@@ -272,10 +307,6 @@ dt {
     }
 }
 
-
-.logo {
-    
-}
 
 section {
     padding: 3rem;
@@ -534,7 +565,43 @@ video {
 
 @media (prefers-color-scheme: dark) {
     body {
-        background: var(--dark-background-color);
-        color: var(--dark-foreground-color);
+        background: var(--dark-background);
+        color: var(--dark-text);
     }
+
+    h1, h2, h3, h4, h5, h6 {
+        color: var(--dark-title);
+    }
+
+    figcaption {
+        color: var(--color-neutral-black);
+    }
+
+    button {
+        background: var(--color-yellow-light);
+    }
+
+    .logo, .navbar ul li a, .logo:visited, .navbar ul li a:visited {
+        color: var(--dark-text);
+    }
+
+    .logo:hover, .navbar ul li a:hover {
+        text-decoration: underline;
+    }
+
+    a.live-link-button {
+        background: var(--color-yellow-light);
+        color: var(--color-neutral-black);
+    }
+
+     a.live-link-button:visited {
+        color: var(--color-neutral-black);
+        font-weight: 800;
+    }
+
+    .hero-image {
+        background: var(--color-neutral-mid);
+    }
+
 }
+
