@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Accessibility HW | Yen Luong</title>
-    <link rel="stylesheet" type="text/css" href="css/style.css">
-    <link rel="stylesheet" type="text/css" href="css/accessibility.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/accessibility.css">
+    <!-- <link rel="stylesheet" type="text/css" href="css/project.css"> -->
     <link rel="icon" href="images/profileicon.png">
-    <link rel="scripts" href="scripts/index-nav.js">
+    <script defer src="scripts/index.js"></script>
 </head>
 
 <body>
@@ -16,33 +17,34 @@
         <header >
             <nav aria-label="Navigation Bar">
                     
-                <a class="logo" role="button" href="index.html" aria-label="go to home">Yen Luong</a>
+                <a class="logo" href="index.html" aria-label="go to home">Yen Luong</a>
                 
                 <button class="btn-menu" type="button" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false">
-                        <span class="bar1" aria-hidden="true"></span>
-                        <span class="bar2" aria-hidden="true"></span>
-                        <span class="bar3" aria-hidden="true"></span>
+                        <div class="bar1" aria-hidden="true"></div>
+                        <div class="bar2" aria-hidden="true"></div>
+                        <div class="bar3" aria-hidden="true"></div>
                 </button>
 
                 <div class="navbar" id="primary-nav">
                     <ul aria-label="navigation menu">
-                        <li aria-label="go to project page"><a href="index.html" role="button" aria-label="Project">Project</a></li>
-                        <li aria-label="go to about page"><a href="about.html" role="button" aria-label="About">About</a></li>
-                        <li aria-label="go to contact page"><a href="mailto:yl3434@drexel.edu" target="_blank" rel="noopener"  role="button" aria-label="Contact">Contact</a></li>
+                        <li aria-label="go to project page"><a href="index.html" aria-label="Project">Project</a></li>
+                        <li aria-label="go to about page"><a href="about.html" aria-label="About">About</a></li>
+                        <li aria-label="go to contact page"><a href="mailto:yl3434@drexel.edu" target="_blank" rel="noopener" aria-label="Contact">Contact</a></li>
                     </ul>
                 </div>
+                
                 <nav class="menu" aria-label="Primary (Mobile)">
                     <ul aria-label="navigation menu">
-                        <li aria-label="go to project page"><a role="button" href="index.html" aria-label="Project">Project</a></li>
-                        <li aria-label="go to about page"><a role="button" href="about.html" aria-label="About">About</a></li>
-                        <li aria-label="go to contact page"><a role="button" href="mailto:yl3434@drexel.edu" target="_blank" rel="noopener" aria-label="Contact">Contact</a></li>
+                        <li aria-label="go to project page"><a href="index.html" aria-label="Project">Project</a></li>
+                        <li aria-label="go to about page"><a href="about.html" aria-label="About">About</a></li>
+                        <li aria-label="go to contact page"><a href="mailto:yl3434@drexel.edu" target="_blank" rel="noopener" aria-label="Contact">Contact</a></li>
                     </ul>
                 </nav>
             </nav>
         </header>
 
-        <main id="main" tabindex="-1">
-            <section class="title">
+        <main  tabindex="-1">
+            <section class="title" tabindex="0">
                 <img class="hero-image" src="images/petes-v2/hero-image.png" alt="Images shoes 4 phone screen which includes home screen, order number screen, customize item screen and cart screen from left to right">
                     
                 <img class="logo" src="images/petes/petes-logo.png" alt="Pete's logo, wavy red text says Pete's Little Lunch Box">
@@ -51,9 +53,9 @@
 
             </section>
 
-        <section aria-labelledby="project-overview" class="overview-container">
+        <section id="main" aria-labelledby="project-overview" class="overview-container">
 
-            <article>
+            <article tabindex="0">
                 <h2 id="project-overview">
                     Project Overview
                 </h2>
@@ -67,7 +69,7 @@
             </a>
             </article>
 
-            <article>
+            <article tabindex="0">
             
                 <h2 id="project-details">Details</h2>
 
@@ -101,43 +103,51 @@
                 Context and Challenge
             </h2>
     
-    
-            <h3>
-                Background
-            </h3>
-            
-            <p>
-                In a previous course, we were tasked to design a functioning Figma prototype for a food truck app. We took this project further by refining the design and developing a functional and dynamic app through repetitive user research and testing. 
-            </p>
-    
-            <h3>
-                Problem
-            </h3>
-    
-            <p>
-                Though Pete's menu initially appeared extensive, it was actually quite small—the illusion of length came from the many customization options displayed at a glance. This presented a unique challenge, as we needed to streamline the menu in a way that maintained its variety without overwhelming users.
-                Additionally, the business lacked a social media presence or branding beyond the truck itself, which featured a red, white, and black color scheme. This gave us creative freedom but also solidified red as the dominant color in our design. Red proved to be both a challenge and an asset—its bold presence made a strong visual impact, yet required thoughtful application to avoid overwhelming the branding. In the end, it became a defining element of Pete's identity, striking a balance between vibrancy and usability.
-            </p>
-    
-    
-            <h3>
-                Goal and Objectives
-            </h3>
+            <article tabindex="0">
 
-            <p><strong>Our goals for this project included:</strong></p>
-            <ul aria-label="List of our goals for this project">
-                <li aria-label="goal 1">Incorporate a dynamic MySQL database to easily pull menu items information</li>
-                <li aria-label="goal 2">Seamless PHP integration to simplify and clean repetitive code</li>
-                <li aria-label="goal 3">Create item detail pages that include customization options in order to simplify the number of repetitive menu items</li>
-                <li aria-label="goal 4">Incorporate an intuitive and clean navigation system and filtering system</li>
-                <li aria-label="goal 5">Create a strong brand identity through the use of a mascot and a consistent color scheme</li>
-            </ul>
+                <h3>
+                    Background
+                </h3>
+                
+                <p>
+                    In a previous course, we were tasked to design a functioning Figma prototype for a food truck app. We took this project further by refining the design and developing a functional and dynamic app through repetitive user research and testing. 
+                </p>
+            </article>
+    
+            <article tabindex="0">
 
-            <p><strong>How we will measure sucess:</strong></p>
-            <p>Our goal is to achieve 90% positive feedback from users as we move from the first user testing to the final user testing. This means ensuring that the web app is intuitive, user-friendly, and meets the needs of our target audience. Additionally, we aim for the web app to function seamlessly, eliminating any bugs or technical issues that could hinder the user experience. By continuously refining the interface, improving performance, and addressing user concerns, we strive to create a polished and reliable product.</p>
+                <h3>
+                    Problem
+                </h3>
+        
+                <p>
+                    Though Pete's menu initially appeared extensive, it was actually quite small—the illusion of length came from the many customization options displayed at a glance. This presented a unique challenge, as we needed to streamline the menu in a way that maintained its variety without overwhelming users.
+                    Additionally, the business lacked a social media presence or branding beyond the truck itself, which featured a red, white, and black color scheme. This gave us creative freedom but also solidified red as the dominant color in our design. Red proved to be both a challenge and an asset—its bold presence made a strong visual impact, yet required thoughtful application to avoid overwhelming the branding. In the end, it became a defining element of Pete's identity, striking a balance between vibrancy and usability.
+                </p>
+            </article>
+    
+            <article tabindex="0">
+                <h3>
+                    Goal and Objectives
+                </h3>
+    
+                <p><strong>Our goals for this project included:</strong></p>
+                <ul aria-label="List of our goals for this project">
+                    <li aria-label="goal 1">Incorporate a dynamic MySQL database to easily pull menu items information</li>
+                    <li aria-label="goal 2">Seamless PHP integration to simplify and clean repetitive code</li>
+                    <li aria-label="goal 3">Create item detail pages that include customization options in order to simplify the number of repetitive menu items</li>
+                    <li aria-label="goal 4">Incorporate an intuitive and clean navigation system and filtering system</li>
+                    <li aria-label="goal 5">Create a strong brand identity through the use of a mascot and a consistent color scheme</li>
+                </ul>
+    
+                <p><strong>How we will measure sucess:</strong></p>
+                <p>Our goal is to achieve 90% positive feedback from users as we move from the first user testing to the final user testing. This means ensuring that the web app is intuitive, user-friendly, and meets the needs of our target audience. Additionally, we aim for the web app to function seamlessly, eliminating any bugs or technical issues that could hinder the user experience. By continuously refining the interface, improving performance, and addressing user concerns, we strive to create a polished and reliable product.</p>
+
+            </article>
+    
         </section> 
     
-        <section aria-labelledby="project-timeline">
+        <section aria-labelledby="project-timeline" tabindex="0">
             <h2 id="project-timeline">Timeline</h2>
 
             <p>
@@ -161,7 +171,7 @@
         <section aria-labelledby="project-insight">
             <h2 id="project-insight">Process and Insight</h2>
 
-            <article aria-labelledby="getting-started">
+            <article aria-labelledby="getting-started" tabindex="0">
 
                 <h3 id="getting-started">Getting started</h3>
     
@@ -171,17 +181,17 @@
                 </p>
             </article>
 
-            <figure class="photo" aria-lable="Original Menu Of Pete's">
+            <figure class="photo" aria-lable="Original Menu Of Pete's" tabindex="0">
                 <img src="images/petes-v2/menu.jpg" alt="images shows a lightblue original menu of Pete's Little Lunch Box">
                 <figcaption>The original menu</figcaption>
             </figure>
 
-            <p>
+            <p tabindex="0">
                 With the database in place, I implemented a PHP script to dynamically fetch menu data, ensuring smooth integration with the front end. Using prepared statements for security, the script queries both the main menu tables and customizable ingredient tables based on user-provided GET parameters. The retrieved data is stored in associative arrays, enabling efficient processing and seamless display within the app.
 
             </p>
 
-            <figure aria-label="Code snippet of how database imported">
+            <figure aria-label="Code snippet of how database imported" tabindex="0">
 
                     <img src="images/petes-v2/main-php.png" alt="example code showing database imported">
             </figure>
@@ -203,12 +213,12 @@
             </figure>
 
     
-            <p>
+            <p tabindex="0">
                 For this project, our team designed and developed a seamless online ordering experience with a user-friendly interface and smooth interactions. The web app allows users to browse the menu, customize their orders, and proceed through checkout with ease. Below are the key design and development highlights that define the final product:
 
             </p>
 
-            <aritcle aria-labelledby="user-experience">
+            <aritcle aria-labelledby="user-experience" tabindex="0">
                 <h3 id="user-experience">
                     User Experience &amp; Navigation
                 </h3>
@@ -218,7 +228,7 @@
                 </p>
             </aritcle>
 
-            <article aria-labelledby="checkout-process">
+            <article aria-labelledby="checkout-process" tabindex="0">
                 <h3 id="checkout-process">
                     Checkout Process
                 </h3>
@@ -228,7 +238,7 @@
 
             </article>
 
-            <article aria-labelledby="view-project">
+            <article aria-labelledby="view-project" tabindex="0">
 
                 <h3 id="view-project">Live Project</h3>
 
@@ -254,5 +264,6 @@
             <p>© 2024 Yen Luong</p>
         </footer>
     </body>
+
 
 </html>           

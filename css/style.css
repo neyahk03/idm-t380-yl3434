@@ -72,7 +72,7 @@ body {
 nav {
     display: flex;
     justify-content: space-between;
-    padding: 1rem 10rem;
+    padding: 2rem 10rem;
     padding-right: 5rem;
 
 }
@@ -94,17 +94,24 @@ nav {
     ul {
         display: flex;
         padding-left: 0;
+        margin: 0;
+        padding: 0;
     }
 
     li {
         list-style-type: none;
-        color: var(--text-color);
+        color: black;
+        margin: 0;
+        padding: 0;
+        padding-inline: 1rem;
     }
 
     li a {
-        color: var(--text-color);
+        color: black;
         text-decoration: none;
-        padding-inline: 2rem;
+        position: relative;
+        display: inline-block;
+        transition: color 0.3s ease;
     }
 
     li a:last-child {
@@ -112,7 +119,31 @@ nav {
     }
 
     li a:visited{
-        color: var(--text-color);
+        color: black;
+    }
+
+    li a:hover,
+    li a:focus-visible {
+        color: var(--lightpink);
+        font-weight: 500;
+    }
+
+    li a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: -0.15rem;
+        height: 2px;
+        background-color: var(--lightpink);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.3s ease;
+    }
+
+    li a:hover::after,
+    li a:focus-visible::after {
+        transform: scaleX(1);
     }
 }
 
@@ -245,6 +276,9 @@ footer {
     text-align: center;
 }
 
+.footer-menu{
+    display: none;
+}
 
 
 
@@ -284,9 +318,18 @@ footer {
             transform: scale(1.05);
         }
     }
+
+    footer p {
+        margin: 0;
+        max-width: none;
+    }
 }
 
 @media screen and (max-width: 550px) {
+    header {
+        padding: 0;
+    }
+    
     .navbar {
         display: none;
     }
@@ -299,7 +342,8 @@ footer {
         cursor: pointer;
     }
 
-    .btn-menu div {
+    .btn-menu div,
+    .btn-menu span {
         height: 2px;
         width: 30px;
         background-color: var(--text-color);
@@ -313,6 +357,11 @@ footer {
         margin: 0;
         padding: 0;
         z-index: 60;
+    }
+
+    .bar1, .bar2, .bar3 {
+        background-color: var(--dark-background-color);
+        width: 45px;
     }
 
     .btn-menu.change {
@@ -348,8 +397,9 @@ footer {
         }
     }
 
-
-
+    .footer-menu {
+        display: none;
+    }
 
     .detail {
         margin: 0;
@@ -384,6 +434,7 @@ footer {
             /* font-size: 3rem; */
             font-weight: 400;
             justify-content: center;
+            font-size: 1.5rem;
     
         }
     
