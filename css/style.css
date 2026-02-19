@@ -42,19 +42,24 @@
     --color-neutral-white: #FFFFFF;
 
     /* red */
-    --color-red-dark: #B24B68;
-    --color-red-mid: #FA6A92;
-    --color-red-light: #FFF0F4;
+    --color-red-dark: #B0291F;
+    --color-red-mid: #EA3729;
+    --color-red-light: #FCE1DF;
 
     /* green */
     --color-green-dark: #006B46;
     --color-green-mid: #008F5D;
     --color-green-light: #D9EEE7;
 
+    /* dark mode */
     --dark-text: var(--color-pink-light);
     --dark-title: var(--color-pink-mid);
     --dark-background: var(--color-neutral-black);
 
+    /* light mode */
+
+    
+    /* error */
     --error-dark: var(--color-red-dark);
     --error-mid: var(--color-red-mid);
     --error-light: var(--color-red-light);
@@ -98,12 +103,87 @@ html {
     box-sizing: border-box;
 }
 
-body {
+/* body {
     font-family: 'urbanist';
     font-size: 1.2rem;
     color: var(--text-color);
     margin: 0;
     padding: 0;
+} */
+
+
+body {
+    font-family: "Roboto", sans-serif;
+    font-size: clamp(1rem, 2.5vw, 1.125rem);
+    line-height: 1.6em;
+    word-spacing: 0.12em;
+    color: var(--text-color);
+}
+
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--dark-red);
+    margin-top: 2rem;
+    line-height: 3.5rem;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--dark-red);
+    margin: 0 0 2rem 0;
+}
+
+h3, .medium-title {
+    text-align: center;
+    font-size: 1.7rem;
+    font-weight: 500;
+    color: var(--dark-red);
+    margin-bottom: 1rem;
+    padding: 0;
+}
+
+
+h4, .small-title {
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--dark-red);
+    margin: 3rem 0 1rem 0;
+    padding: 0;
+}
+
+
+/* visible focus indicators for keyboard users */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+video:focus-visible {
+    outline: 3px solid var(--color-pink-dark);
+    outline-offset: 2px;
+
+}
+
+/* skip link */
+.skip-link {
+    position: absolute;
+    top: -4rem;
+    left: 1rem;
+    background: #000;
+    color: #fff;
+    padding: 1rem;
+    z-index: 1000;
+    border-radius: 1.5rem;
+}
+
+.skip-link:focus {
+    top: 1rem;
 }
 
 /* nav bar and menu */
@@ -117,15 +197,38 @@ nav {
 
 .logo {
     font-weight: 700;
-    
-    a {
-        color: var(--text-color);
-        text-decoration: none;
-    }
+    font-size: 1.2rem;
+    color: black;
+    text-decoration: none;
+    position: relative;
+    display: inline-block;
+    transition: color 0.2s ease;
+}
 
-    a:visited {
-        color: var(--text-color);
-    }
+.logo:visited {
+    color: black;
+}
+
+.logo::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -0.15rem;
+    width: 100%;
+    height: 2px;
+    background-color: var(--lightpink);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    color: var(--lightpink);
+}
+
+.logo:hover::after,
+.logo:focus-visible::after {
+    transform: scaleX(1);
 }
 
 .navbar {
@@ -389,13 +492,13 @@ footer {
         transition: 0.3s;
     }
     
-    button {
+    /* button {
         border: none;
         background-color: transparent;
         margin: 0;
         padding: 0;
         z-index: 60;
-    }
+    } */
 
     .bar1, .bar2, .bar3 {
         background-color: var(--dark-background-color);
@@ -503,4 +606,52 @@ footer {
         transform: none;
     }
     
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01 !important;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background: var(--dark-background);
+        color: var(--dark-text);
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        color: var(--dark-title);
+    }
+
+    figcaption {
+        color: var(--color-neutral-black);
+    }
+
+    button {
+        background: var(--color-yellow-light);
+    }
+
+    .logo, .navbar ul li a, .logo:visited, .navbar ul li a:visited {
+        color: var(--dark-text);
+    }   
+
+    a.live-link-button {
+        background: var(--color-yellow-light);
+        color: var(--color-neutral-black);
+    }
+
+     a.live-link-button:visited {
+        color: var(--color-neutral-black);
+        font-weight: 800;
+    }
+
+    .hero-image {
+        background: var(--color-neutral-mid);
+    }
+
+    
+
 }

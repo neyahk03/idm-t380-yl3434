@@ -4,19 +4,21 @@
     gap: 0.2rem;
 } */
 
-input:focus {
-  outline: 3px solid pink;
-  outline-offset: 1px;
-  -moz-outline-radius: 2px;
+main {
+    margin-top: 2rem;   
+}
+section {
+    display: flex;
+    justify-content: center;
+    padding-top: 0;
 }
 
-/* fieldset {
-border: none;
+form {
+    display: block;
+    background-color: var(--color-pink-light);
+    padding:3rem;
+    border-radius: 2rem;
 }
-
-legend {
-    display: none;
-} */
 
 fieldset {
     border: none;
@@ -35,6 +37,22 @@ legend {
     white-space: nowrap;
 }
 
+input, textarea {
+    width: 50vw;
+    height: 3rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--color-neutral-mid);
+    padding: 1rem;
+    font-size: 1rem;
+    font-family: "Roboto", sans-serif;
+}
+
+.input-wrap {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
 .required {
     color: red;
 }
@@ -44,18 +62,62 @@ legend {
     font-size: 0.9rem;
 }
 
-
 .error-icon {
-  color: red;
-  font-weight: 700;
-  display: inline-block;
-  width: 1rem;
-  margin-left: 0.35rem;
-  text-align: center;
-  line-height: 1;
-  visibility: hidden;
+    color: red;
+    font-weight: 700;
+    display: inline-block;
+    position: absolute;
+    right: 1rem;
+    width: 2rem;
+    margin-left: 0.35rem;
+    text-align: center;
+    line-height: 1;
+    visibility: hidden;
+}
+
+svg {
+    width: 2rem;
+    height: 1.8rem
 }
 
 .error-icon.is-visible {
-  visibility: visible;
+    visibility: visible;
+}
+
+button {
+    background: var(--color-pink-dark);
+    color: white;
+    border: transparent;
+    border-radius: 2rem;
+    padding: 0.7rem 1.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: 700;
+    transition: all ease-in 0.1s;
+}
+
+button:nth-child(2) {
+    background: transparent;
+    color: var(--color-pink-dark);
+    border: 2px solid var(--color-pink-dark);
+    font-weight: 700;
+}
+
+button:hover {
+    scale: 1.05;
+}
+
+.button-group {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+@media screen and (max-width: 550px) {
+    .button-group {
+        flex-direction: column;
+    }
+
+    
 }

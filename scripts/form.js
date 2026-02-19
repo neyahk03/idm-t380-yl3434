@@ -27,6 +27,9 @@ function validateFirstName(showRequired = false) {
       firstnameIcon,
       showRequired ? "First name is required" : ""
     );
+    firstnameInput.style.background = "var(--error-light)";
+    firstnameInput.style.border = "3px solid var(--error-mid)";
+
     return;
   }
 
@@ -37,6 +40,8 @@ function validateFirstName(showRequired = false) {
       firstnameIcon,
       "First name cannot contain numbers"
     );
+    firstnameInput.style.background = "var(--error-light)";
+    firstnameInput.style.border = "3px solid var(--error-mid)";
     return;
   }
 
@@ -53,6 +58,8 @@ function validateLastName(showRequired = false) {
       lastnameIcon,
       showRequired ? "Last name is required" : ""
     );
+    lastnameInput.style.background = "var(--error-light)";
+    lastnameInput.style.border = "3px solid var(--error-mid)";
     return;
   }
 
@@ -63,6 +70,8 @@ function validateLastName(showRequired = false) {
       lastnameIcon,
       "Last name cannot contain numbers"
     );
+    lastnameInput.style.background = "var(--error-light)";
+    lastnameInput.style.border = "3px solid var(--error-mid)";
     return;
   }
 
@@ -79,6 +88,8 @@ function validateEmail(showRequired = false) {
       emailIcon,
       showRequired ? "Email is required" : ""
     );
+    emailInput.style.background = "var(--error-light)";
+    emailInput.style.border = "3px solid var(--error-mid)";
     return;
   }
 
@@ -89,6 +100,8 @@ function validateEmail(showRequired = false) {
       emailIcon,
       "Please enter a valid email address."
     );
+    emailInput.style.background = "var(--error-light)";
+    emailInput.style.border = "3px solid var(--error-mid)";
     return;
   }
 

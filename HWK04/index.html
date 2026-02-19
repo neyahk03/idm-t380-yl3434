@@ -4,79 +4,135 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact</title>
-    <link rel="stylesheet" href="css/contact.css">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="/images/profileicon.png">
+    <link rel="stylesheet" href="/css/contact.css">
+    <link rel="stylesheet" href="/css/style.css">
+
 
 </head>
 <body>
+    <a class="skip-link" href="#main" aria-label="Skip to main content">Skip to main content</a>
 
-    <h1>Send me a message</h1>
+        <header >
+            <nav aria-label="Navigation Bar">
+                    
+                <a class="logo" href="index.html" aria-label="go to home">Yen Luong</a>
+                
+                <button class="btn-menu" type="button" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false">
+                        <div class="bar1" aria-hidden="true"></div>
+                        <div class="bar2" aria-hidden="true"></div>
+                        <div class="bar3" aria-hidden="true"></div>
+                </button>
 
-    <form action="" autocomplete="on">
-        <fieldset>
-            <legend>Personal Information</legend>
+                <div class="navbar" id="primary-nav">
+                    <ul aria-label="navigation menu">
+                        <li aria-label="go to project page"><a href="index.html" aria-label="Project">Project</a></li>
+                        <li aria-label="go to about page"><a href="about.html" aria-label="About">About</a></li>
+                        <li aria-label="go to contact page"><a href="mailto:yl3434@drexel.edu" target="_blank" rel="noopener" aria-label="Contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <nav class="menu" aria-label="Primary (Mobile)">
+                    <ul aria-label="navigation menu">
+                        <li aria-label="go to project page"><a href="index.html" aria-label="Project">Project</a></li>
+                        <li aria-label="go to about page"><a href="about.html" aria-label="About">About</a></li>
+                        <li aria-label="go to contact page"><a href="mailto:yl3434@drexel.edu" target="_blank" rel="noopener" aria-label="Contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </nav>
+        </header>
 
-            <label for="first-name" aria-label="First Name">First Name:</label> 
-            <span class="required">*</span><br>
+        <main tabindex="-1">
 
-            <input 
-                type="text" 
-                id="first-name" 
-                name="first-name" 
-                placeholder="John" 
-                required 
-                aria-required="true" 
-                aria-describedby="firstname-error" 
-                aria-invalid="false">
-            <span class="error-icon" id="firstname-icon" aria-hidden="true">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-alert-icon lucide-circle-alert"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
-            </span><br>
-            <span class="error-message" id="firstname-error" role="alert"></span><br>
+            <h2>Send me a message</h2>
+        
+            <section class="form-container" aria-label="contact form">
+        
+                <form action="" autocomplete="on" id="main" tabindex="0">
+            
+                    <fieldset>
+                        <legend>Personal Information</legend>
+            
+                        <label for="first-name" aria-label="First Name">First Name:</label> 
+                        <span class="required">*</span><br>
+            
+                        <div class="input-wrap" aria-label="first name input">
+        
+                            <input 
+                                type="text" 
+                                id="first-name" 
+                                name="first-name" 
+                                placeholder="John" 
+                                required 
+                                aria-required="true" 
+                                aria-describedby="firstname-error" 
+                                aria-invalid="false">
+                            <span class="error-icon" id="firstname-icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-alert-icon lucide-circle-alert"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+                            </span>
+                        </div>
+                        <span class="error-message" id="firstname-error" role="alert"></span><br>
+            
+                        <label for="last-name" aria-label="Last Name">Last Name:</label>
+                        <span class="required">*</span><br>
+                        <div class="input-wrap" aria-label="last name input">
+                            <input 
+                            type="text" 
+                            id="last-name" 
+                            name="last-name" 
+                            placeholder="Doe" 
+                            required 
+                            aria-required="true"
+                            aria-describedby="lastname-error"
+                            aria-invalid="false">
+                            <span class="error-icon" id="lastname-icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-alert-icon lucide-circle-alert"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+                            </span>
+                        </div>
+                        <span class="error-message" id="lastname-error" role="alert"></span><br>
+            
+                        <label for="email" aria-label="Email Address">Email:</label>
+                        <span class="required">*</span><br>
+                        <div class="input-wrap" aria-label="email input">
+        
+                            <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            placeholder="johndoe@gmail.com" 
+                            required 
+                            aria-required="true"
+                            aria-describedby="email-error"
+                            aria-invalid="false">
+                            <span class="error-icon" id="email-icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-alert-icon lucide-circle-alert"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+                            </span>
+                        </div>
+                        <span class="error-message" id="email-error" role="alert"></span><br>
+                    </fieldset>
+            
+                    <fieldset>
+                        <legend>Message</legend>
+                        <label for="message" aria-label="Enter your message">Message</label><br>
+                        <textarea name="message" style="height: 9rem;" id="message" placeholder="Let me know what you have in mind!"></textarea>
+            
+                    </fieldset>
+            
+                    <section class="button-group">
+        
+                        <button type="submit">Submit</button>
+                        <button type="reset">Reset</button>
+                    </section>
+                </form>
+            </section>
+        </main>
 
-            <label for="last-name" aria-label="Last Name">Last Name:</label>
-            <span class="required">*</span><br>
-            <input 
-            type="text" 
-            id="last-name" 
-            name="last-name" 
-            placeholder="Doe" 
-            required 
-            aria-required="true"
-            aria-describedby="lastname-error"
-            aria-invalid="false">
-            <span class="error-icon" id="lastname-icon" aria-hidden="true">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-alert-icon lucide-circle-alert"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
-            </span><br>
-            <span class="error-message" id="lastname-error" role="alert"></span><br>
 
-            <label for="email" aria-label="Email Address">Email:</label>
-            <span class="required">*</span><br>
-            <input 
-            type="email" 
-            id="email" 
-            name="email" 
-            placeholder="johndoe@gmail.com" 
-            required 
-            aria-required="true"
-            aria-describedby="email-error"
-            aria-invalid="false">
-            <span class="error-icon" id="email-icon" aria-hidden="true">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-alert-icon lucide-circle-alert"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
-            </span><br>
-            <span class="error-message" id="email-error" role="alert"></span><br>
-        </fieldset>
-
-        <fieldset>
-            <legend>Message</legend>
-            <label for="message" aria-label="Enter your message">Message</label><br>
-            <textarea name="message" rows="10" cols="30" id="message" placeholder="Let me know what you have in mind!"></textarea>
-
-        </fieldset>
-
-        <button type="submit">Submit</button>
-        <button type="reset">Reset</button>
-    </form>
+    <footer aria-label="Site footer">
+            <p>© 2024 Yen Luong</p>
+        </footer>
 </body>
 
-<script src="scripts/form.js"></script>
+<script src="/scripts/form.js"></script>
+<script src="/scripts/index.js"></script>
 </html>
