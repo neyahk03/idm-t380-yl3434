@@ -1,0 +1,28 @@
+/* label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+} */
+
+input:focus {
+  outline: 3px solid pink;
+  outline-offset: 1px;
+  -moz-outline-radius: 2px;
+}
+
+/* fieldset {
+border: none;
+}
+
+legend {
+    display: none;
+} */
+
+.required {
+    color: red;
+}
+
+.error-message {
+    color: red;
+    font-size: 0.9rem;
+}

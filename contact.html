@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+    <h1>Send me a message</h1>
+
+    <form action="" autocomplete="on">
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="first-name" aria-label="First Name">First Name:</label> 
+            <span class="required">*</span><br>
+            <input 
+                type="text" 
+                id="first-name" 
+                name="first-name" 
+                placeholder="John" 
+                required 
+                aria-required="true" 
+                aria-describedby="firstname-error" 
+                aria-invalid="false"><br>
+            <span class="error-message" id="firstname-error" role="alert"></span><br>
+
+            <label for="last-name" aria-label="Last Name">Last Name:</label>
+            <span class="required">*</span><br>
+            <input 
+            type="text" 
+            id="last-name" 
+            name="last-name" 
+            placeholder="Doe" 
+            required 
+            aria-required="true"
+            aria-describedby="lastname-error"
+            aria-invalid="false"><br>
+            <span class="error-message" id="lastname-error" role="alert"></span><br>
+
+            <label for="email" aria-label="Email Address">Email:</label>
+            <span class="required">*</span><br>
+            <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            placeholder="johndoe@gmail.com" 
+            required 
+            aria-required="true"
+            aria-describedby="email-error"
+            aria-invalid="false"><br>
+            <span class="error-message" id="email-error" role="alert"></span><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Message</legend>
+            <label for="message" aria-label="Enter your message">Message</label><br>
+            <textarea name="message" rows="10" cols="30" id="message" placeholder="Let me know what you have in mind!"></textarea>
+
+        </fieldset>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+
+<script src="scripts/form.js"></script>
+</html>

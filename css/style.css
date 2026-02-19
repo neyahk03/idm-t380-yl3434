@@ -23,6 +23,44 @@
     font-style: normal;
 }
 
+:root {
+    /* primary pink */
+    --color-pink-dark: #B24B68;
+    --color-pink-mid: #FA6A92;
+    --color-pink-light: #FFF0F4;
+
+    /* secondary yellow */
+    --color-yellow-dark: #B49644;
+    --color-yellow-mid: #FED361;
+    --color-yellow-light: #FFF1CE;
+
+    /* neutral */
+    --color-neutral-black: #1f1f1f;
+    --color-neutral-dark: #585052;
+    --color-neutral-mid: #9C9899;
+    --color-neutral-light: #E0DFDF;
+    --color-neutral-white: #FFFFFF;
+
+    /* red */
+    --color-red-dark: #B24B68;
+    --color-red-mid: #FA6A92;
+    --color-red-light: #FFF0F4;
+
+    /* green */
+    --color-green-dark: #006B46;
+    --color-green-mid: #008F5D;
+    --color-green-light: #D9EEE7;
+
+    --dark-text: var(--color-pink-light);
+    --dark-title: var(--color-pink-mid);
+    --dark-background: var(--color-neutral-black);
+
+    --error-dark: var(--color-red-dark);
+    --error-mid: var(--color-red-mid);
+    --error-light: var(--color-red-light);
+
+}
+
 html {
     --white: #ffffff;
     --black: #111111;
