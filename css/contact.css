@@ -121,3 +121,29 @@ button:hover {
 
     
 }
+
+@media (prefers-color-scheme: dark) {
+    
+
+    form {
+        color: var(--text-color);
+        background-color: var(--color-neutral-mid);
+    }
+
+    input, textarea {
+        background-color: var(--color-neutral-light);
+    }
+
+    button {
+        color: var(--text-color);
+    }
+
+    .required {
+        color: var(--error-dark);
+    }
+
+    button:nth-child(2) {
+        color: var(--color-pink-light);
+        border: 3px solid var(--color-pink-light)
+    }
+}
