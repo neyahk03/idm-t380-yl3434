@@ -18,6 +18,7 @@
 
             <label for="first-name" aria-label="First Name">First Name:</label> 
             <span class="required">*</span><br>
+
             <input 
                 type="text" 
                 id="first-name" 
@@ -26,7 +27,10 @@
                 required 
                 aria-required="true" 
                 aria-describedby="firstname-error" 
-                aria-invalid="false"><br>
+                aria-invalid="false">
+            <span class="error-icon" id="firstname-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-alert-icon lucide-circle-alert"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+            </span><br>
             <span class="error-message" id="firstname-error" role="alert"></span><br>
 
             <label for="last-name" aria-label="Last Name">Last Name:</label>
@@ -39,7 +43,10 @@
             required 
             aria-required="true"
             aria-describedby="lastname-error"
-            aria-invalid="false"><br>
+            aria-invalid="false">
+            <span class="error-icon" id="lastname-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-alert-icon lucide-circle-alert"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+            </span><br>
             <span class="error-message" id="lastname-error" role="alert"></span><br>
 
             <label for="email" aria-label="Email Address">Email:</label>
@@ -52,7 +59,10 @@
             required 
             aria-required="true"
             aria-describedby="email-error"
-            aria-invalid="false"><br>
+            aria-invalid="false">
+            <span class="error-icon" id="email-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-alert-icon lucide-circle-alert"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+            </span><br>
             <span class="error-message" id="email-error" role="alert"></span><br>
         </fieldset>
 
@@ -64,6 +74,7 @@
         </fieldset>
 
         <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
     </form>
 </body>
 

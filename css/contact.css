@@ -18,6 +18,23 @@ legend {
     display: none;
 } */
 
+fieldset {
+    border: none;
+}
+
+legend {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
 .required {
     color: red;
 }
@@ -25,4 +42,20 @@ legend {
 .error-message {
     color: red;
     font-size: 0.9rem;
+}
+
+
+.error-icon {
+  color: red;
+  font-weight: 700;
+  display: inline-block;
+  width: 1rem;
+  margin-left: 0.35rem;
+  text-align: center;
+  line-height: 1;
+  visibility: hidden;
+}
+
+.error-icon.is-visible {
+  visibility: visible;
 }
