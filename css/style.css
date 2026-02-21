@@ -1,8 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
 
 @font-face {
-    font-family: 'phudublack';
-    src:url('../fonts/Phudu-Black.woff') format('woff');
+    font-family: 'phuduvar(--text-default)';
+    src:url('../fonts/Phudu-var(--text-default).woff') format('woff');
     font-weight: normal;
     font-style: normal;
 }
@@ -23,101 +23,24 @@
     font-style: normal;
 }
 
-:root {
-    /* primary pink */
-    --color-pink-dark: #B24B68;
-    --color-pink-mid: #FA6A92;
-    --color-pink-light: #FFF0F4;
-
-    /* secondary yellow */
-    --color-yellow-dark: #B49644;
-    --color-yellow-mid: #FED361;
-    --color-yellow-light: #FFF1CE;
-
-    /* neutral */
-    --color-neutral-black: #1f1f1f;
-    --color-neutral-dark: #585052;
-    --color-neutral-mid: #9C9899;
-    --color-neutral-light: #E0DFDF;
-    --color-neutral-white: #FFFFFF;
-
-    /* red */
-    --color-red-dark: #B0291F;
-    --color-red-mid: #EA3729;
-    --color-red-light: #FCE1DF;
-
-    /* green */
-    --color-green-dark: #006B46;
-    --color-green-mid: #008F5D;
-    --color-green-light: #D9EEE7;
-
-    /* dark mode */
-    --dark-text: var(--color-pink-light);
-    --dark-title: var(--color-pink-mid);
-    --dark-background: var(--color-neutral-black);
-
-    /* light mode */
-
-    
-    /* error */
-    --error-dark: var(--color-red-dark);
-    --error-mid: var(--color-red-mid);
-    --error-light: var(--color-red-light);
-
-}
-
 html {
-    --white: #ffffff;
-    --black: #111111;
-    --red: #a63b33;
-    --dark-red: #7a2a25;
-    --blue: #2f6fab;
-    --light-blue: #cbeaff;
-    --lightblue: #AEE2FD;
-    --lightpink: #FFCBD4;
-
-    --orange: #FF8400;
-
-    --text-color: var(--black);
-    --menu-background-color: var(--lightpink);
-
-    --background-color: var(--white);
-    --foreground-color: var(--red);
-    --accent-color-1: var(--dark-red);
-    --accent-color-2: var(--blue);
-    --accent-color-3: var(--light-blue);
-
-    --dark-background-color: #0f0f12;
-    --dark-foreground-color: #f5f5f5;
-    --dark-accent-color: var(--lightpink);
-
     --font-light: 'poppinslight';
     --font-regular: 'poppinsregular';
-    --font-bold: 'phudublack', var(--font-regular);
+    --font-bold: 'phuduvar(--text-default)', var(--font-regular);
 
     --rhythm: 2rem;
-
 }
 
 * {
     box-sizing: border-box;
 }
 
-/* body {
-    font-family: 'urbanist';
-    font-size: 1.2rem;
-    color: var(--text-color);
-    margin: 0;
-    padding: 0;
-} */
-
-
 body {
     font-family: "Roboto", sans-serif;
     font-size: clamp(1rem, 2.5vw, 1.125rem);
     line-height: 1.6em;
     word-spacing: 0.12em;
-    color: var(--text-color);
+    color: var(--text-primary);
 }
 
 h1 {
@@ -125,7 +48,7 @@ h1 {
     text-transform: uppercase;
     font-size: 3rem;
     font-weight: 900;
-    color: var(--dark-red);
+    color: var(--text-primary);
     margin-top: 2rem;
     line-height: 3.5rem;
 }
@@ -134,7 +57,7 @@ h2 {
     text-align: center;
     font-size: 2rem;
     font-weight: 600;
-    color: var(--dark-red);
+    color: var(--text-primary);
     margin: 0 0 2rem 0;
 }
 
@@ -142,7 +65,7 @@ h3, .medium-title {
     text-align: center;
     font-size: 1.7rem;
     font-weight: 500;
-    color: var(--dark-red);
+    color: var(--text-primary);
     margin-bottom: 1rem;
     padding: 0;
 }
@@ -152,7 +75,7 @@ h4, .small-title {
     text-align: center;
     font-size: 1.5rem;
     font-weight: 500;
-    color: var(--dark-red);
+    color: var(--text-primary);
     margin: 3rem 0 1rem 0;
     padding: 0;
 }
@@ -165,7 +88,7 @@ input:focus-visible,
 select:focus-visible,
 textarea:focus-visible,
 video:focus-visible {
-    outline: 3px solid var(--color-pink-dark);
+    outline: 3px solid var(--pink-800);
     outline-offset: 2px;
 
 }
@@ -175,8 +98,8 @@ video:focus-visible {
     position: absolute;
     top: -4rem;
     left: 1rem;
-    background: #000;
-    color: #fff;
+    background: var(--bg-dark);
+    color: var(--text-dark-bg);
     padding: 1rem;
     z-index: 1000;
     border-radius: 1.5rem;
@@ -198,7 +121,7 @@ nav {
 .logo {
     font-weight: 700;
     font-size: 1.2rem;
-    color: black;
+    color: var(--text-default);
     text-decoration: none;
     position: relative;
     display: inline-block;
@@ -206,7 +129,7 @@ nav {
 }
 
 .logo:visited {
-    color: black;
+    color: var(--text-default);
 }
 
 .logo::after {
@@ -216,14 +139,14 @@ nav {
     bottom: -0.15rem;
     width: 100%;
     height: 2px;
-    background-color: var(--lightpink);
+    background-color: var(--pink-300);
     transform: scaleX(0);
     transform-origin: left;
     transition: transform 0.3s ease;
 }
 
 .logo:hover {
-    color: var(--lightpink);
+    color: var(--pink-300);
 }
 
 .logo:hover::after,
@@ -241,14 +164,14 @@ nav {
 
     li {
         list-style-type: none;
-        color: black;
+        color: var(--text-default);
         margin: 0;
         padding: 0;
         padding-inline: 1rem;
     }
 
     li a {
-        color: black;
+        color: var(--text-default);
         text-decoration: none;
         position: relative;
         display: inline-block;
@@ -260,12 +183,12 @@ nav {
     }
 
     li a:visited{
-        color: black;
+        color: var(--text-default);
     }
 
     li a:hover,
     li a:focus-visible {
-        color: var(--lightpink);
+        color: var(--pink-300);
         font-weight: 500;
     }
 
@@ -276,7 +199,7 @@ nav {
         right: 0;
         bottom: -0.15rem;
         height: 2px;
-        background-color: var(--lightpink);
+        background-color: var(--pink-300);
         transform: scaleX(0);
         transform-origin: left;
         transition: transform 0.3s ease;
@@ -327,7 +250,7 @@ nav {
 }
 
 .hero {
-    background-color: var(--lightpink);
+    background-color: var(--pink-300);
     display: flex;
     padding: 5rem 20rem;
     align-items: center;
@@ -337,7 +260,7 @@ nav {
 }
 
 .wrapper {
-    background-color: var(--lightblue);
+    background-color: var(--pink-100);
 
     display: flex;
     /* padding: 8rem auto; */
@@ -380,7 +303,7 @@ nav {
 .view {
     margin: 0 auto;
     transition: transform 0.3s ease;
-    /* border: 1px solid black; */
+    /* border: 1px solid var(--text-default); */
     
     width: fit-content;
     
@@ -389,7 +312,7 @@ nav {
 
     
     a {
-        color: lightyellow;
+        color: var(--text-dark-bg);
         text-decoration: none;
         
         padding: 1rem;
@@ -618,20 +541,16 @@ footer {
 
 @media (prefers-color-scheme: dark) {
     body {
-        background: var(--dark-background);
-        color: var(--dark-text);
+        background: var(--bg-dark);
+        color: var(--text-dark);
     }
 
     h1, h2, h3, h4, h5, h6 {
-        color: var(--dark-title);
+        color: var(--text-dark);
     }
 
     figcaption {
-        color: var(--color-neutral-black);
-    }
-
-    button {
-        background: var(--color-yellow-light);
+        color: var(--color-neutral-var(--text-default));
     }
 
     .logo, .navbar ul li a, .logo:visited, .navbar ul li a:visited {
@@ -640,11 +559,11 @@ footer {
 
     a.live-link-button {
         background: var(--color-yellow-light);
-        color: var(--color-neutral-black);
+        color: var(--color-neutral-var(--text-default));
     }
 
      a.live-link-button:visited {
-        color: var(--color-neutral-black);
+        color: var(--color-neutral-var(--text-default));
         font-weight: 800;
     }
 
@@ -652,6 +571,21 @@ footer {
         background: var(--color-neutral-mid);
     }
 
-    
+    .navbar {
+    ul {
+        display: flex;
+        padding-left: 0;
+        margin: 0;
+        padding: 0;
+    }
+
+    li {
+        color: var(--text-dark);
+    }
+
+    li a:visited{
+        color: var(--text-dark);
+    }
+}
 
 }

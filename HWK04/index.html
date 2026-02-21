@@ -7,6 +7,7 @@
     <link rel="icon" href="/images/profileicon.png">
     <link rel="stylesheet" href="/css/contact.css">
     <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/index.css">
 
 
 </head>
@@ -16,7 +17,7 @@
         <header >
             <nav aria-label="Navigation Bar">
                     
-                <a class="logo" href="index.html" aria-label="go to home">Yen Luong</a>
+                <a class="logo" href="/index.html" aria-label="go to home">Yen Luong</a>
                 
                 <button class="btn-menu" type="button" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false">
                         <div class="bar1" aria-hidden="true"></div>
@@ -26,9 +27,9 @@
 
                 <div class="navbar" id="primary-nav">
                     <ul aria-label="navigation menu">
-                        <li aria-label="go to project page"><a href="index.html" aria-label="Project">Project</a></li>
-                        <li aria-label="go to about page"><a href="about.html" aria-label="About">About</a></li>
-                        <li aria-label="go to contact page"><a href="mailto:yl3434@drexel.edu" target="_blank" rel="noopener" aria-label="Contact">Contact</a></li>
+                        <li aria-label="go to project page"><a href="/index.html" aria-label="Project">Project</a></li>
+                        <li aria-label="go to about page"><a href="/about.html" aria-label="About">About</a></li>
+                        <li aria-label="go to contact page"><a href="/HWK04/index.html" rel="noopener" aria-label="Contact">Contact</a></li>
                     </ul>
                 </div>
                 
@@ -48,7 +49,7 @@
         
             <section class="form-container" aria-label="contact form">
         
-                <form action="" autocomplete="on" id="main" tabindex="0">
+                <form action="https://formspree.io/f/mreaarjo" method="POST" autocomplete="on" id="main" tabindex="0" novalidate>
             
                     <fieldset>
                         <legend>Personal Information</legend>
@@ -123,6 +124,21 @@
                         <button type="submit" >Submit</button>
                         <button type="reset">Reset</button>
                     </section>
+
+                <div id="status-modal" class="status-modal" aria-labelledby="form-status" role="dialog" aria-modal="true">
+
+                    <div aria-label="close button" class="btn-container">
+                        <button type="button" aria-label="Close status modal" class="close-icon" tabindex="0">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x-icon lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                        </button>
+                    </div>
+
+                    <article class="alert-content" aria-label="status content">
+                        <p id="form-status" class="form-status" aria-live="polite"></p>
+                    </article>
+
+                </div>
+
                 </form>
             </section>
         </main>
