@@ -172,6 +172,7 @@ button:hover {
 
 .form-status[data-state="success"] {
     color: var(--clr-success-0);
+    text-align: center;
 }
 
 
