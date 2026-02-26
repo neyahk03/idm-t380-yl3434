@@ -40,7 +40,8 @@ body {
     font-size: clamp(1rem, 2.5vw, 1.125rem);
     line-height: 1.6em;
     word-spacing: 0.12em;
-    color: var(--text-primary);
+    color: var(--text-default);
+    background-color: var(--bg);
 }
 
 h1 {
@@ -48,7 +49,7 @@ h1 {
     text-transform: uppercase;
     font-size: 3rem;
     font-weight: 900;
-    color: var(--text-primary);
+    color: var(--text-default);
     margin-top: 2rem;
     line-height: 3.5rem;
 }
@@ -65,7 +66,7 @@ h3, .medium-title {
     text-align: center;
     font-size: 1.7rem;
     font-weight: 500;
-    color: var(--text-primary);
+    color: var(--text-default);
     margin-bottom: 1rem;
     padding: 0;
 }
@@ -75,7 +76,7 @@ h4, .small-title {
     text-align: center;
     font-size: 1.5rem;
     font-weight: 500;
-    color: var(--text-primary);
+    color: var(--text-default);
     margin: 3rem 0 1rem 0;
     padding: 0;
 }
@@ -98,11 +99,11 @@ video:focus-visible {
     position: absolute;
     top: -4rem;
     left: 1rem;
-    background: var(--bg-dark);
+    background: var(--bg-primary-dark);
     color: var(--text-dark-bg);
     padding: 1rem;
     z-index: 1000;
-    border-radius: 1.5rem;
+    border-radius: 2rem;
 }
 
 .skip-link:focus {
@@ -139,14 +140,14 @@ nav {
     bottom: -0.15rem;
     width: 100%;
     height: 2px;
-    background-color: var(--pink-300);
+    background-color: var(--text-primary);
     transform: scaleX(0);
     transform-origin: left;
     transition: transform 0.3s ease;
 }
 
 .logo:hover {
-    color: var(--pink-300);
+    color: var(--text-primary);
 }
 
 .logo:hover::after,
@@ -188,7 +189,7 @@ nav {
 
     li a:hover,
     li a:focus-visible {
-        color: var(--pink-300);
+        color: var(--text-primary);
         font-weight: 500;
     }
 
@@ -199,7 +200,7 @@ nav {
         right: 0;
         bottom: -0.15rem;
         height: 2px;
-        background-color: var(--pink-300);
+        background-color: var(--text-primary);
         transform: scaleX(0);
         transform-origin: left;
         transition: transform 0.3s ease;
@@ -250,7 +251,7 @@ nav {
 }
 
 .hero {
-    background-color: var(--pink-300);
+    background-color: var(--bg-primary-light);
     display: flex;
     padding: 5rem 20rem;
     align-items: center;
@@ -260,7 +261,7 @@ nav {
 }
 
 .wrapper {
-    background-color: var(--pink-100);
+    background-color: var(--bg-primary-light);
 
     display: flex;
     /* padding: 8rem auto; */
@@ -428,7 +429,7 @@ footer {
     .btn-menu span {
         height: 2px;
         width: 30px;
-        background-color: var(--text-color);
+        background-color: var(--text-default);
         margin: 5px 0;
         transition: 0.3s;
     }
@@ -442,7 +443,7 @@ footer {
     } */
 
     .bar1, .bar2, .bar3 {
-        background-color: var(--dark-background-color);
+        background-color: var(--bg-primary-dark);
         width: 45px;
     }
 
@@ -489,7 +490,7 @@ footer {
 
     .menu {
         display: block;
-        background-color: var(--menu-background-color);
+        background-color: var(--bg-primary-light);
         /* grid-column: 1/8;
         grid-row-start: 1; */
         text-align: center;
@@ -526,11 +527,11 @@ footer {
     
             a {
                 text-decoration: none;
-                color: var(--text-color);
+                color: var(--text-default);
             }
     
             a:visited {
-                color: var(--text-color);
+                color: var(--text-default);
             }
     
             a:active {
@@ -550,14 +551,7 @@ footer {
 }
 
 
-@media (prefers-reduced-motion: reduce) {
-    * {
-        animation-duration: 0.01ms !important;
-        transition-duration: 0.01 !important;
-    }
-}
-
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
     body {
         background: var(--bg-dark);
         color: var(--text-dark);
@@ -606,4 +600,4 @@ footer {
     }
 }
 
-}
+} */

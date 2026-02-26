@@ -1,160 +1,165 @@
 :root {
-    /** Base colors */
---clr-dark-0: #121212;
---clr-light-0: #fbfbfe;
+    /* Base */
+    --clr-dark-0: #121212;
+    --clr-light-0: #fbfbfe;
+
+    /* Brand palette */
+    --pink-50: #fff0f4;
+    --pink-100: #fdd1dd;
+    --pink-200: #fdbacd;
+    --pink-300: #fc9bb6;
+    --pink-400: #fb88a8;
+    --pink-500: #fa6a92;
+    --pink-600: #d85a7d;
+    --pink-700: #b24b68;
+    --pink-800: #8a3a50;
+    --pink-900: #683240;
+
+    /* Neutral palette */
+    --neutral-0: #ffffff;
+    --neutral-10: #fafafa;
+    --neutral-20: #f6f6f6;
+    --neutral-30: #ececec;
+    --neutral-40: #e0e0e0;
+    --neutral-50: #c4c4c4;
+    --neutral-60: #b6b6b6;
+    --neutral-70: #aaaaaa;
+    --neutral-80: #9b9b9b;
+    --neutral-90: #8d8d8d;
+    --neutral-100: #7f7f7f;
+    --neutral-200: #717171;
+    --neutral-300: #636363;
+    --neutral-400: #575757;
+    --neutral-500: #494949;
+    --neutral-600: #3d3d3d;
+    --neutral-700: #2c2c2c;
+    --neutral-800: #1e1e1e;
+    --neutral-900: #261b1d;
 
 
-/* Primary palette - light theme (darker shades) */
---clr-primary-0: #fa6a92; /* base */
---clr-primary-100: #db5e81;
---clr-primary-200: #bd5370;
---clr-primary-300: #a0485f;
---clr-primary-400: #843d4f;
---clr-primary-500: #683240;
+    --surface-tonal-a0: #261b1d;
+    --surface-tonal-a10: #3b3032;
+    --surface-tonal-a20: #504648;
+    --surface-tonal-a30: #675e5f;
+    --surface-tonal-a40: #7f7778;
+    --surface-tonal-a50: #979091;
 
---pink-50: #fff0f4;
---pink-100: #fdd1dd;
---pink-200: #fdbacd;
---pink-300: #fc9bb6;
---pink-400: #fb88a8;
---pink-500: #fa6a92;
---pink-600: #fa6a92;
---pink-700: #b24b68;
---pink-800: #8a3a50;
---pink-900: #8a3a50; 
+    /* Status palette */
+    --success-500: #22946e;
+    --success-300: #32d09c;
+    --success-100: #71deba;
 
-/* neutral palette - light theme */
---clr-neutral-0: #ffffff;
---clr-neutral-100: #f0f0f0;
---clr-neutral-200: #e1e1e1;
---clr-neutral-300: #d3d3d3;
---clr-neutral-400: #c5c5c5;
---clr-neutral-500: #b6b6b6;
+    --warning-500: #fbbd08;
+    --warning-300: #fcd153;
+    --warning-100: #fde59f;
 
---neutral-0: #FFFFFF;
---neutral-10: #fafafa;
---neutral-20: #f6f6f6;
---neutral-30: #ececec;
---neutral-40: #e0e0e0;
---neutral-50: #c4c4c4;
---neutral-60: #b6b6b6;
---neutral-70: #aaaaaa;
---neutral-80: #9b9b9b;
---neutral-90: #8d8d8d;
+    --danger-500: #db2828;
+    --danger-300: #e66a6a;
+    --danger-100: #ffbcbc;
 
---neutral-100: #7f7f7f;
---neutral-200: #717171;
---neutral-300: #636363;
---neutral-400: #575757;
---neutral-500: #494949;
---neutral-600: #3d3d3d;
---neutral-700: #2c2c2c;
---neutral-800: #1e1e1e;
---neutral-900: #121212; 
+    --info-500: #2185d0;
+    --info-300: #59a9e5;
+    --info-100: #9bcbef;
 
-/* success light */
---clr-success-0: #22946e;
---clr-success-100: #32d09c;
---clr-success-200: #71deba;
+    /* Semantic theme tokens (light mode) */
+    --bg: var(--neutral-20);
+    --bg-light: var(--neutral-0);
+    --bg-mid: var(--neutral-30);
+    --bg-dark: var(--neutral-900);
+    --bg-primary-light: var(--pink-50);
+    --bg-primary: var(--pink-100);
+    --bg-primary-dark: var(--pink-900);
+    --bg-primary-dark-mode: var(--bg-primary-dark);
 
-/* warning light */
---clr-warning-0: #fbbd08;
---clr-warning-100: #fcd153;
---clr-warning-200: #fde59f;
+    --text-default: var(--neutral-800);
+    --text-default-dark: var(--neutral-20);
+    --text-dark-bg: var(--neutral-20);
+    --text-primary: var(--pink-500);
+    --text-primary-dark: var(--pink-900);
+    --text-dark: var(--pink-700);
+    --placeholder: var(--neutral-500);
 
-/* danger light */
---clr-danger-0: #db2828;
---clr-danger-100: #e66a6a;
---clr-danger-200: #ffbcbc;
+    --icon-default: var(--text-default);
+    --border: var(--neutral-40);
 
-/* info light */
---clr-info-0: #2185d0;
---clr-info-100: #59a9e5;
---clr-info-200: #9bcbef;
+    --success-icon: var(--success-100);
+    --success-bg: var(--success-500);
+    --warning-icon: var(--warning-100);
+    --warning-bg: var(--warning-500);
+    --danger-icon: var(--danger-500);
+    --danger-bg: var(--danger-100);
+    --info-icon: var(--info-100);
+    --info-bg: var(--info-500);
 
-/* default */
---bg: var(--neutral-20);
---bg-light: var(--neutral-0);
---bg-primary: var(--pink-100);
---bg-primary-dark: var(--pink-900);
+    /* Backward-compatible aliases used in other files */
+    --clr-primary-0: var(--pink-500);
+    --clr-primary-100: var(--pink-600);
+    --clr-primary-200: var(--pink-700);
+    --clr-primary-300: var(--pink-800);
+    --clr-primary-400: var(--pink-900);
+    --clr-primary-500: var(--pink-900);
 
---text-default: var(--neutral-800);
---text-dark-bg: var(--neutral-20);
+    --clr-neutral-0: var(--neutral-0);
+    --clr-neutral-100: var(--neutral-10);
+    --clr-neutral-200: var(--neutral-20);
+    --clr-neutral-300: var(--neutral-40);
+    --clr-neutral-400: var(--neutral-60);
+    --clr-neutral-500: var(--neutral-80);
 
---text-primary: var(--pink-500);
---text-primary-dark: var(--pink-900);
+    --clr-success-0: var(--success-500);
+    --clr-success-100: var(--success-300);
+    --clr-success-200: var(--success-100);
 
---placeholder: var(--clr-neutral-500);
+    --clr-warning-0: var(--warning-500);
+    --clr-warning-100: var(--warning-300);
+    --clr-warning-200: var(--warning-100);
 
-/* dark mode */
---bg-dark: var(--neutral-800);
---bg-mid: var(--neutral-20);
---bg-primary-dark-mode: var(--pink-900);
+    --clr-danger-0: var(--danger-500);
+    --clr-danger-100: var(--danger-300);
+    --clr-danger-200: var(--danger-100);
 
---text-default-dark: var(--neutral-20);
---text-dark: var(--pink-700);
-
-/* --text-light: var(--clr-light-0);
---text-primary-dark: var(--clr-primary-300);
---text-primary: var(--clr-primary-200);
- */
-
-
-/* icons */
---icon-default: var(--neutral-800);
---border: var(--clr-neutral-300);
-
---success-icon: var(--clr-success-200);
---success-bg: var(--clr-success-0);
-
---warning-icon: var(--clr-warning-200);
---warning-bg: var(--clr-warning-0);
-
---danger-icon: var(--clr-danger-0);
---danger-bg: var(--clr-danger-200);
-
---info-icon: var(--clr-info-200);
---info-bg: var(--clr-info-0);
-
+    --clr-info-0: var(--info-500);
+    --clr-info-100: var(--info-300);
+    --clr-info-200: var(--info-100);
 }
 
 @media (prefers-color-scheme: dark) {
     :root {
-        /* Primary palette - dark theme (lighter tints) */ 
-        --clr-primary-0: #fa6a92; /* base */
-        --clr-primary-100: #fd7d9d;
-        --clr-primary-200: #ff8ea9;
-        --clr-primary-300: #ff9fb5;
-        --clr-primary-400: #ffb0c1;
-        --clr-primary-500: #ffc0cd;
+        /* Only override semantic tokens for dark mode */
+        --bg: var(--neutral-900);
+        --bg-light: var(--neutral-30);
+        --bg-mid: var(--neutral-700);
+        --bg-dark: var(--neutral-20);
+        --bg-primary-light: var(--surface-tonal-a0);
+        --bg-primary: var(--surface-tonal-a10);
+        --bg-primary-dark: var(--pink-200);
+        --bg-primary-dark-mode: var(--bg-primary-dark);
 
-        /* neutral palette - dark theme */
-        --clr-neutral-0: #121212;
-        --clr-neutral-100: #282828;
-        --clr-neutral-200: #3f3f3f;
-        --clr-neutral-300: #575757;
-        --clr-neutral-400: #717171;
-        --clr-neutral-500: #8b8b8b;
+        --text-default: var(--neutral-20);
+        --text-default-dark: var(--neutral-900);
+        --text-dark-bg: var(--neutral-600);
+        --text-primary: var(--pink-500);
+        --text-primary-dark: var(--pink-200);
+        --text-dark: var(--pink-300);
+        --placeholder: var(--neutral-70);
 
-        /** Success colors dark */
-        --clr-success-0: #22946e;
-        --clr-success-100: #47d5a6;
-        --clr-success-200: #9ae8ce;
+        --icon-default: var(--text-default);
+        --border: var(--neutral-500);
 
-        /** Warning colors dark */
-        --clr-warning-0: #fbbd08;
-        --clr-warning-100: #fdd86c;
-        --clr-warning-200: #fef3d1;
-
-        /** Danger colors dark */
-        --clr-danger-0: #db2828;
-        --clr-danger-100: #ea7f7f;
-        --clr-danger-200: #f8d7d7;
-        
-        /** Info colors  dark*/
-        --clr-info-0: #2185d0;
-        --clr-info-100: #6fb4e8;
-        --clr-info-200: #c7e2f6;
+        --success-icon: var(--success-100);
+        --success-bg: var(--success-500);
+        --warning-icon: var(--warning-100);
+        --warning-bg: var(--warning-500);
+        --danger-icon: #ff9a9a;
+        --danger-bg: #4b1a1a;
+        --info-icon: var(--info-100);
+        --info-bg: var(--info-500);
     }
 }
 
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01 !important;
+    }
+}
