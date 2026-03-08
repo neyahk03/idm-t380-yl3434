@@ -2,6 +2,7 @@
     /* Base */
     --clr-dark-0: #121212;
     --clr-light-0: #fbfbfe;
+    --pinkish: #fdfdfd; 
 
     /* Brand palette */
     --pink-50: #fff0f4;
@@ -14,6 +15,7 @@
     --pink-700: #b24b68;
     --pink-800: #8a3a50;
     --pink-900: #683240;
+    --pink-950: #44232c;
 
     /* Neutral palette */
     --neutral-0: #ffffff;
@@ -62,7 +64,7 @@
     --info-100: #9bcbef;
 
     /* Semantic theme tokens (light mode) */
-    --bg: var(--neutral-20);
+    --bg: var(--pinkish);
     --bg-light: var(--neutral-0);
     --bg-mid: var(--neutral-30);
     --bg-dark: var(--neutral-900);
@@ -71,7 +73,7 @@
     --bg-primary-dark: var(--pink-900);
     --bg-primary-dark-mode: var(--bg-primary-dark);
 
-    --text-default: var(--neutral-800);
+    --text-default: var(--pink-950);
     --text-default-dark: var(--neutral-20);
     --text-dark-bg: var(--neutral-20);
     --text-primary: var(--pink-500);
@@ -87,9 +89,12 @@
     --warning-icon: var(--warning-100);
     --warning-bg: var(--warning-500);
     --danger-icon: var(--danger-500);
+    --danger-text: var(--danger-500);
     --danger-bg: var(--danger-100);
     --info-icon: var(--info-100);
     --info-bg: var(--info-500);
+
+    --focus-outline: var(--pink-700);
 
     /* Backward-compatible aliases used in other files */
     --clr-primary-0: var(--pink-500);
@@ -154,6 +159,9 @@
         --danger-bg: #4b1a1a;
         --info-icon: var(--info-100);
         --info-bg: var(--info-500);
+
+        --focus-outline: var(--pink-200);
+
     }
 }
 

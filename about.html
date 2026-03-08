@@ -7,78 +7,109 @@
     <link rel="icon" href="images/profileicon.png">
     <link rel="stylesheet" type="text/css" href="css/about.css">
     <link rel="stylesheet" href="css/index.css">
-    
-    <script defer src="scripts/index.js"></script>
-
+    <link rel="stylesheet" href="css/accessibility.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-        <nav>
-            <div class="logo">
-                <p>
-                    <a href="index.html">Yen Luong</a>
-                </p>  
-            </div>
+    <a class="skip-link" href="#main" aria-label="Skip to main content">Skip to main content</a>
 
-            <button class="btn-menu">
-                    <div class="bar1"></div>
-                    <div class="bar2"></div>
-                    <div class="bar3"></div>
+    <header >
+        <nav aria-label="Navigation Bar">
+                
+            <a class="logo" href="/index.html" aria-label="go to home">Yen Luong</a>
+            
+            <button class="btn-menu" type="button" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false">
+                    <div class="bar1" aria-hidden="true"></div>
+                    <div class="bar2" aria-hidden="true"></div>
+                    <div class="bar3" aria-hidden="true"></div>
             </button>
 
-            <div class="navbar">
-                <ul>
-                    <li><a href="index.html">Project</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="HWK04/index.html">Contact</a></li>
-
+            <div class="navbar" id="primary-nav">
+                <ul aria-label="navigation menu">
+                    <li aria-label="go to about page">
+                        <a href="/about.html" aria-label="About">About</a>
+                    </li>
+                    <li aria-label="go to contact page">
+                        <a href="/HWK04/index.html" aria-label="Contact">Contact</a>
+                    </li>
                 </ul>
             </div>
+            
+            <nav class="menu" aria-label="Primary (Mobile)">
+                <ul aria-label="navigation menu">
+                    <li aria-label="go to about page"><a href="about.html" aria-label="About">About</a></li>
+                    <li aria-label="go to contact page"><a href="/HWK04/index.html" aria-label="Contact">Contact</a></li>
+                </ul>
+            </nav>
         </nav>
+    </header>      
 
-        
+    <main id="main" tabindex="-1">
+        <section class="about" aria-label="about section">
+            <figure class="pic" aria-label="profile-image">
+                <img id="profile-image" src="images/luongyen.jpeg" alt="Yen Luong's profile photo">
+            </figure>
 
-        <section class="about">
-            <div class="pic">
-                <img src="images/luongyen.jpeg" alt="Yen Luong photo">
-            </div>
-
-            <div class="introduction">
-                <p>Hi! My name is <strong>Yen Luong</strong> and I'm a User Experience and Interaction Design student at Drexel University. I'm originally from Vietnam and now I'm located in Philadelphia, where I'm pursuing my passion for design.</p>
+            <article aria-label="Introduction" class="introduction">
+                <h1>About me</h1>
+                <p>Hi! I'm Yen! I'm a User Experience and Interaction Design student at Drexel University. I'm passionate about creating digital experiences that re both visually engaging and effortless to use. I love designing interfaces that help people achieve their goals with ease without confusion or unnecessary complexity.</p>
                 
-                <p>The rich culture and heritage of my hometown, Vietnam, have profoundly influenced my design philosophy. It's not just where I'm from; it's who I am, and that essence permeates every aspect of my work.</p>
-    
-                <p>In my free time, I enjoy making matcha and crocheting stuffs for my loved ones.</p>
+                <p>While I'm still exploring and refining my craft, I'm especially drawn to UI design and front-end development. These areas challenge both my creative and logical sides, letting me find that balance where aesthetics and functionality work hand in hand.</p>
+        
+                <p>When I'm not designing, you can often find me making matcha, baking or crocheting. Lately, I've been learning how to knit and exploring felt crafts, which I've found to be great ways to spark creativity and inspire new ideas in my design work.</p>
+            </article> 
+            
+            <section class="contact" aria-labelledby="contact-heading">
+                <h2 id="contact-heading">You can contact me via</h2>    
+                <ul class="link" aria-label="contact methods">
 
-                <strong>Contact me via</strong>
+                    <li aria-label="link to github">
+                        <a class="social-btn" href="https://github.com/neyahk03" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github-icon lucide-github" aria-hidden="true">
+                                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+                                <path d="M9 18c-4.51 2-5-2-7-2"/>
+                            </svg>
+                            Github
+                        </a>
+                    </li>
 
-                <div class="link">
-                    <a href="https://github.com/neyahk03" target="_blank">Github</a>
-                    <a href="https://www.linkedin.com/in/yenkhaluong/" target="_blank">LinkedIn</a>
-                    <a href="mailto:yl3434@gmail.com" target="_blank">Mail</a>
-                </div>
+                    <li aria-label="link to linkedin">
+                        <a class="social-btn" href="https://www.linkedin.com/in/yenkhaluong/" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin-icon lucide-linkedin" aria-hidden="true">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                <rect width="4" height="12" x="2" y="9"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                            LinkedIn
+                        </a>
+                    </li>
 
-                <strong class="resume">
-                    <a href="doc/YenLuongResume-3.pdf" target="_blank">View my Resume (PDF)</a>
-                </strong>
-
-    
-            </div>
+                    <li aria-label="link to email">
+                        <a class="social-btn" href="mailto:yl3434@gmail.com">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail-icon lucide-mail" aria-hidden="true">
+                                <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/>
+                                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                            </svg>
+                            Email
+                        </a>
+                    </li>
+                    
+                    <li aria-label="send me a message link">
+                        <a href="/HWK04/index.html" class="message">Or leave me a message</a>
+                    </li>
+                </ul>
+            </section>
         </section>
+    
+
+    </main>
 
 
-        <footer>
-            <p>© 2024 Yen Luong</p>
-        </footer>
 
-    <div class="menu">
-        <ul>
-            <li><a href="index.html">Project</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="mailto:yl3434@drexel.edu" target="_blank">Contact</a></li>
-
-        </ul>
-    </div>
+    <footer>
+        <p>© 2024 Yen Luong</p>
+    </footer>
 
     <script src="scripts/index.js"></script>
 </body>
