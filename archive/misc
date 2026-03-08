@@ -1,0 +1,108 @@
+@media screen and (max-width: 550px) {
+    header {
+        padding: 0;
+    }
+    
+    .navbar {
+        display: none;
+    }
+
+    .btn-menu {
+        display: block;
+
+    }
+
+    .btn-menu:hover {
+        cursor: pointer;
+    }
+
+    .btn-menu div,
+    .btn-menu span {
+        height: 2px;
+        width: 30px;
+        background-color: var(--text-default);
+        margin: 5px 0;
+        transition: 0.3s;
+    }
+    
+
+    .bar1, .bar2, .bar3 {
+        background-color: var(--bg-primary-dark);
+        width: 45px;
+    }
+
+    .btn-menu.change {
+        .bar1 {
+            transform: translate(0, 7px) rotate(-45deg);
+        }
+        
+        .bar2 {opacity: 0;}
+        
+        .bar3 {
+            transform: translate(0, -7px) rotate(45deg);
+        }
+    }
+
+ 
+
+    .menu {
+        display: block;
+        background-color: var(--bg-primary-light);
+        /* grid-column: 1/8;
+        grid-row-start: 1; */
+        text-align: center;
+        /* font-family: var(--font-bold); */
+        position: fixed;
+        width: 100vw;
+    
+        transform: translateY(-100vh);
+        transition: transform 225ms ease-in-out;
+        z-index: 50;
+        right: 0;
+        top: 0;
+        height: 100vh;
+    
+        
+        ul {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            /* transform: translateY(-56px); */
+            
+            display: flex;
+            flex-direction: column;
+            /* font-size: 3rem; */
+            font-weight: 400;
+            justify-content: center;
+            font-size: 1.5rem;
+    
+        }
+    
+        ul li {
+            list-style-type: none;
+            margin: 1rem 0;
+    
+            a {
+                text-decoration: none;
+                color: var(--text-default);
+            }
+    
+            a:visited {
+                color: var(--text-default);
+            }
+    
+            a:active {
+                text-decoration:underline;
+            }
+    
+            a:active {
+                text-decoration: underline;
+            }
+        }
+    }
+
+    .menu.open {
+        transform: none;
+    }
+    
+}
