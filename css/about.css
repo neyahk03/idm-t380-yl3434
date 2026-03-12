@@ -139,7 +139,7 @@ ul.link li {
 
 }
 
-@media screen and (max-width: 390px) {
+@media screen and (max-width: 450px) {
     .about {
         padding: 1rem;
 

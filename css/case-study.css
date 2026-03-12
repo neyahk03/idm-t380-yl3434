@@ -1,6 +1,7 @@
 main {
     padding: 5rem;
     padding-top: 0;
+    scroll-behavior: smooth;
 }
 
 a {
@@ -115,14 +116,16 @@ pre code {
     main {
         padding: 1rem;
     }
+
+    h1 {
+        line-height: 1.25;
+    }
 }
 
 
 
 
-@media screen and (max-width: 390px) {
+@media screen and (max-width: 450px) {
 
-    h1 {
-        line-height: 1.25;
-    }
+    
 }
