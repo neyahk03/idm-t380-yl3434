@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study for Accessibility Website</title>
+    <link rel="icon" href="../../images/profileicon.png">
+    <link rel="stylesheet" href="../../css/index.css">
+    <link rel="stylesheet" href="../../css/final-style.css">
+    <link rel="stylesheet" href="../../css/case-study.css">
+</head>
+    
+<body>
+    <a class="skip-link" href="#main" aria-label="Skip to main content">Skip to main content</a>
+
+    <header >
+        <nav aria-label="Navigation Bar">
+                
+            <a class="logo" href="/final/" aria-label="Home">
+                <img src="../../images/logo.svg" alt="YL logo">
+            </a>
+            
+            <button class="btn-menu" type="button" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false">
+                    <div class="bar1" aria-hidden="true"></div>
+                    <div class="bar2" aria-hidden="true"></div>
+                    <div class="bar3" aria-hidden="true"></div>
+            </button>
+
+            <div class="navbar" id="primary-nav">
+                <ul aria-label="navigation menu">
+                    <li aria-label="go to about page">
+                        <a href="/final/about/" aria-label="About">About</a>
+                    </li>
+                    <li aria-label="go to contact page">
+                        <a href="/final/contact/" aria-label="Contact">Contact</a>
+                    </li>
+                    <li aria-label="case study">
+                        <a href="/final/case-study/" aria-label="Case Study">Case Study</a>
+                    </li>
+                </ul>
+            </div>
+            
+            <nav class="menu" aria-label="Primary (Mobile)">
+                <ul aria-label="navigation menu">
+                    <li aria-label="go to about page"><a href="/final/about/" aria-label="About">About</a></li>
+                    <li aria-label="go to contact page">
+                        <a href="/final/contact/" aria-label="Contact">Contact</a>
+                    
+                    </li>
+                    <li aria-label="case study">
+                        <a href="/final/case study/" aria-label="Case Study">Case Study</a>
+                    </li>
+                </ul>
+            </nav>
+        </nav>
+    </header>      
+
+    <main id="main" tabindex="-1">
+        <!-- 
+        hero image
+        overview
+        context and challenge
+        process and insight
+        solution
+        result
+        -->
+
+        <section class="introduction">
+            <div class="hero-wrapper">
+
+                <img src="../../images/casestudy/Laptop-hero.png" alt="laptop mockup with image of home screen">
+            </div>
+            <h1>Accessibility Website Case Study</h1>
+        </section>
+
+        <article class="overview">
+            <h2>Overview</h2>
+            <p>
+                This project applies accessibility principles to create an inclusive website experience. The goal was to understand how to implement WCAG standards and accessibility attributes, addressing the needs of users with different disabilities, and enabling seamless navigation throughout the site.
+            </p>
+        </article>
+
+        <article class="context">
+            <h2>Challenges</h2>
+            <p>
+                One of the biggest challenges I encountered was realizing that accessibility extends beyond color contrast. While I was familiar with using WCAG guidelines to create readable and visually accessible interfaces, I learned that making a website truly inclusive also requires attention to keyboard usability, screen reader compatibility, semantic structure, focus indicators, and clear content hierarchy. This shifted my perspective from seeing accessibility as mainly a visual design concern to understanding it as a holistic part of the entire user experience.
+            </p>
+        </article>
+    
+
+        <section aria-label="solution" class="process">
+            <h2 id="solution">How I Made My Existing Website More Accessible</h2>
+
+            <article aria-labelledby="color-contrast">
+                <h3 id="color-contrast">Increased Color Contrast</h3>
+                <p>
+                    One of the accessibility issues I identified on my existing website was low contrast between some text and background color combinations. This can make content difficult to read for users with low vision or color blindness and may prevent the site from meeting WCAG 2.0 AA standards. To improve this, I used <a class="inline-link" href="https://webaim.org/resources/contrastchecker/">WebAIM's Contrast Checker</a> to test my existing theme colors and refine them, selecting combinations that provided enough contrast while still fitting the overall visual design. I then put together a robust color palette with "OK for Text", "OK for UI Components" & "Low Contrast, Decorative Only" sections and Accessible Color Contrast Options Palette. This gave me a clearer and more consistent system for applying colors accessibly throughout the website.
+                </p>
+
+                <figure>
+                    <div class="img-wrapper">
+                        <img src="../../images/casestudy/Robust Color Scheme.png" alt="Robust Color Palette with shade of primary, status and neutral colors">
+
+                        <img src="../../images/casestudy/Accessible Color Contrast Options Palette.png" alt="accessible color contrast options palette shows different pairs of color for text, ui components and decoration">
+                    </div>
+                    <figcaption class="caption">Robust Color Palette (left) and ccessible Color Contrast Options Palette (right)</figcaption>
+                </figure>
+
+            </article>
+
+            <article aria-labelledby="dark-mode">
+                <h3 id="dark-mode">Dark Mode</h3>
+                <p>I added a dark mode option to make the website more adaptable to different user preferences and viewing conditions. This can help users who are sensitive to bright screens or find darker interfaces more comfortable to use. To keep dark mode accessible, I made sure text and background colors still had sufficient contrast, preserved clear focus states, and kept interactive elements easy to recognize. This allowed the website to remain readable, consistent, and usable across both light and dark themes.</p>
+
+                <figure>
+                    <div class="img-wrapper">
+                        <img src="../../images/casestudy/light-mode.png" alt="contact form in light mode">
+                        <img src="../../images/casestudy/dark-mode.png" alt="contact form in dark mode">
+                    </div>
+                    <figcaption class="caption">Light Mode (left) and Dark Mode (right)</figcaption>
+                </figure>
+            </article>
+
+            <article aria-labelledby="font">
+                <h3 id="font">Better Typography</h3>
+                <p>
+                    To improve font legibility, I applied web-accessible typography techniques to make the website easier to read across different devices and for a wider range of users. This included using accessible fonts (Roboto, sans-serif), adjusting font size, line height, spacing, and line length, improving color contrast, and considering color blindness in my design choices. I also strengthened responsive typography with CSS clamp(), supported screen readers, added a skip navigation link, improved keyboard navigation and focus states, and used custom properties to maintain consistency while respecting user preferences.
+                </p>
+            </article>
+
+            <article aria-labelledby="semantic">
+                <h3 id="semantic">Improved Semantic HTML and Document Structure</h3>
+                <p>
+                    When I first built my website, I relied heavily on <code>&lt;div&gt;</code> and <code>&lt;span&gt;</code> elements, even in places where more descriptive HTML tags were available. As I revised the site, I improved the semantic HTML and overall document structure by replacing generic containers with more meaningful elements that better describe the content and purpose of each section. I also refined the heading hierarchy and added more descriptive alt text for images, which helped make the site easier for screen readers and other assistive technologies to interpret.
+                </p>
+
+                <p>Before:</p>
+                <pre><code>
+&lt;div class="photo"&gt;
+    &lt;img src="images/petes-v2/init-session-id.png" alt="example 2"&gt;
+&lt;/div&gt;
+                </code></pre>
+                
+
+                <p>After:</p>
+                <pre><code>
+&lt;figure&gt;
+    &lt;img src="images/petes-2/init-session-id.png" alt="code section to create session id"&gt;
+    &lt;figcaption&gt;PHP script handle when user choose "Continue as Guest"&lt;/figcaption&gt;
+&lt;/figure&gt;
+                </code></pre>
+
+
+                <p>
+                    I also used ARIA labels more carefully to provide additional context only where needed. Alongside these structural updates, I optimized the page design through CSS by refining the color scheme, using a mobile-first approach, applying media queries, and improving layout responsiveness. Together, these changes created a clearer document structure and a more accessible, adaptable user experience.
+                </p>
+            </article>
+
+            <article aria-labelledby="form">
+                <h3 id="form">Accessible Form</h3>
+                <p>For the form section, I focused on making the experience more accessible and user-friendly by using proper semantic HTML, correctly associating labels with form inputs, and choosing input types that matched the expected content. I clearly marked required fields with visual indicators and added validation with error handling to help users recognize and correct mistakes. These improvements made the form more understandable, easier to navigate, and more supportive for a wider range of users.</p>
+
+                <figure>
+                    <img src="../../images/casestudy/form.png" alt="contact form with error in first name, last name and email">
+                    <figcaption class="caption">Validation user's input</figcaption>
+                </figure>
+            </article>
+
+        </section>
+
+        <!-- <section aria-labelledby="solution" class="solution">
+            <h2 id="solution">Result</h2>
+            <p>I improved my website's accessibility by refining its color contrast, typography, semantic HTML structure, and interactive elements. I tested and updated my color palette using WebAIM's Contrast Checker, applied accessible typography techniques, improved keyboard and screen reader support, and replaced generic HTML containers with more meaningful semantic elements. I also created a more accessible form with proper labels, input types, required field indicators, validation, and error handling.</p>
+        </section> -->
+
+        <article aria-labelledby="learn" class="learn">
+            <h2 id="learn">What I Learn</h2>
+            <p>Through this process, I learned that accessibility is not just about meeting technical standards, but about creating a website that more people can comfortably use, understand, and navigate. This project helped me see accessibility as an essential part of designing a thoughtful and inclusive user experience.</p>
+        </article>
+    </main>
+
+
+
+    <footer>
+        © 2026 Yen Luong
+    </footer>
+
+    <script src="../../scripts/index.js"></script>
+</body>
+</html>     

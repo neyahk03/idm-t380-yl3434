@@ -29,10 +29,13 @@ html {
     --font-bold: 'phuduvar(--text-default)', var(--font-regular);
 
     --rhythm: 2rem;
+        margin: 0;
+    padding: 0;
 }
 
 * {
     box-sizing: border-box;
+
 }
 
 
