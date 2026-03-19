@@ -70,7 +70,7 @@
     --bg-dark: var(--neutral-900);
     --bg-primary-light: var(--pink-50);
     --bg-primary: var(--pink-100);
-    --bg-primary-dark: var(--pink-700);
+    --bg-primary-dark: var(--pink-900);
     --bg-primary-dark-mode: var(--bg-primary-dark);
 
     --text-default: var(--pink-950);

@@ -81,8 +81,8 @@ ul.link li {
 .social-btn {
     border: none;
     border-radius: 999px;
-    background-color: var(--text-primary);
-    color: var(--text-dark-bg);
+    background-color: var(--bg-primary-dark);
+    color: var(--text-default-dark);
     padding: 0.65rem 1.25rem;
     font-size: 0.95rem;
     font-weight: 600;
@@ -100,6 +100,27 @@ ul.link li {
 
 .resume-btn:hover, .social-btn:hover {
     transform: scale(1.05);
+}
+
+.skip {
+    position: absolute;
+    left: -9999px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.skip:focus {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding: 1rem 1.5rem;
+    background-color: var(--bg-primary-dark);
+    color: var(--text-default-dark);
+    border-radius: 999px;
+    z-index: 1000;
 }
 
 
